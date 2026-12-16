@@ -1,0 +1,42 @@
+{
+  "name": "Kubota D722 – MPS103DE – 10 kVA – 1-phasiger Stromgenerator – DPX-25119",
+  "sku": "DPX-25119",
+  "brand": "Kubota",
+  "description": "Im Lieferumfang enthalten: Batterieladegerät, 3-Wege-Ventil, Steckdosen: 63 A – 16 A",
+  "description_html": "",
+  "price": 6950.0,
+  "currency": "EUR",
+  "availability": "InStock",
+  "specs": {},
+  "source_url": "https://www.dpx.nl/de/voorraad/kubota-d722-mps103de-10-kva-1-ph-genset-dpx-25119/",
+  "image_urls": [
+    "https://www.dpx.nl/wp-content/uploads/2026/09/56692642-1.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/09/56692642-2.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/09/56692642-3.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/09/56692642-4.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/09/56692642-5.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2024/09/DPX-Power_2024_RGB.png",
+    "https://www.dpx.nl/wp-content/uploads/2026/10/57664246-1-768x576.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/10/57741893-1-768x576.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/11/57913069-1-768x576.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/10/57741895-1-768x576.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/10/57664254-1-768x576.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/10/57664253-1-768x576.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/09/54608874-1-768x576.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/10/57741896-1-768x576.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/11/57999445-1-768x576.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/10/57188452-1-768x576.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/09/56446543-1-768x576.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2026/09/55367331-1-2-768x576.jpg",
+    "https://www.dpx.nl/wp-content/uploads/2024/06/dpxpower-logo-wit-rood.png"
+  ],
+  "category_url": "https://www.dpx.nl/de/voorraad/",
+  "category_label": "stromerzeuger",
+  "images": [
+    "products/dpx-nl/kubota-d722-mps103de-10-kva-1-phasiger-stromgenerator-dpx-25/1.jpg",
+    "products/dpx-nl/kubota-d722-mps103de-10-kva-1-phasiger-stromgenerator-dpx-25/2.jpg",
+    "products/dpx-nl/kubota-d722-mps103de-10-kva-1-phasiger-stromgenerator-dpx-25/3.jpg",
+    "products/dpx-nl/kubota-d722-mps103de-10-kva-1-phasiger-stromgenerator-dpx-25/4.jpg",
+    "products/dpx-nl/kubota-d722-mps103de-10-kva-1-phasiger-stromgenerator-dpx-25/5.jpg"
+  ]
+}

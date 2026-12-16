@@ -1,0 +1,42 @@
+{
+  "name": "Könner & Söhnen Elektro-holzspalter KS 8TKE 52/35",
+  "sku": "5112",
+  "brand": null,
+  "description": "Könner & Söhnen Elektro-holzspalter KS 8TKE 52/35. Maximale Spaltkraft: 8 TonnenMaximale Stammlänge: 520 mmMaximaler Stammdurchmesser: 350 mm",
+  "description_html": "",
+  "price": 790.0,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {
+    "Kategorie :": "Holzspalter",
+    "Gewicht :": "170 kg",
+    "EAN :": "4260405364145",
+    "Spannung :": "230 V",
+    "Frequenz :": "50 Hz",
+    "Motorleistung :": "2000 W",
+    "Maximale Spaltkraft, Tonne :": "8",
+    "Typ des Motors :": "Elektro",
+    "Modell des Motors :": "KS ECO 2100",
+    "Maximale Stammlänge :": "520 mm",
+    "Maximaler Stammdurchmesser :": "350 mm",
+    "Spaltzykluszeit :": "~ 2 sek",
+    "Arbeitsposition :": "Horizontal",
+    "Schwungraddrehzahl, U/min :": "400",
+    "Kabellänge :": "1,7 m",
+    "Wicklung des Elektromotor :": "Kupfer",
+    "Räder :": "8″",
+    "Abmessungen Brutto (LxBxH) :": "1270x340x780 mm",
+    "Nettogewicht :": "110 kg",
+    "Bruttogewicht :": "130 kg",
+    "Schutzklasse :": "IP54M"
+  },
+  "source_url": "https://www.hahn-profis.de/konner-sohnen-elektro-holzspalter-ks-8tke-52-35/",
+  "image_urls": [
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/5112-5_ks-8tke-52-35-01.png?ff=1&x=1024&y=768&q=85&ts=6315b805&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/holzspalter/",
+  "category_label": "holzspalter",
+  "images": [
+    "products/hahn-profis-de/k-nner-s-hnen-elektro-holzspalter-ks-8tke-52-35/1.png"
+  ]
+}
