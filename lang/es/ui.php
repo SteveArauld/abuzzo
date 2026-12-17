@@ -17,6 +17,8 @@ return [
         'company_text' => 'Abruzzo Macchine SRL es una empresa italiana y distribuye maquinaria profesional para silvicultura, madera e industria.',
         'contact_title' => 'Consulta y contacto',
         'contact_text' => 'Describa el uso. Respondemos con una valoración técnica o una oferta.',
+        'empty_categories' => 'Todavía no hay categorías publicadas.',
+        'empty_products' => 'Por ahora no hay máquinas publicadas.',
     ],
     'advantages' => [
         'machines' => ['title' => 'Máquinas profesionales', 'text' => 'Equipo para bosque, madera y energía.'],
@@ -68,9 +70,9 @@ return [
     ],
     'pages' => [
         'impressum' => 'Datos del proveedor. La dirección, el registro y el IVA se publicarán cuando estén verificados.',
-        'datenschutz' => 'Las consultas se guardan para poder responder. El texto completo se añadirá con los datos verificados.',
-        'agb' => 'Las condiciones generales se publicarán tras la revisión legal.',
-        'widerruf' => 'La información sobre el desistimiento se publicará tras la verificación.',
+        'datenschutz' => 'Qué datos se guardan en un pedido o un contacto, y para qué.',
+        'agb' => 'Condiciones contractuales e información al cliente de Abruzzo Macchine SRL.',
+        'widerruf' => 'Derecho de desistimiento de los consumidores y nota para pedidos profesionales.',
         'versand' => 'Las condiciones de entrega se indican en cada máquina, cuando existen. No hay un precio de envío fijo.',
         'rueckgabe' => 'La devolución y el reembolso se describirán cuando las condiciones estén definidas.',
     ],

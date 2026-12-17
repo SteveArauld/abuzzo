@@ -1,5 +1,5 @@
 @if ($products->isEmpty())
-    <p class="text-caption cl-text-7">{{ __('ui.catalog.empty') }}</p>
+    @include('partials.storefront.catalog-empty', ['message' => __('ui.catalog.empty')])
 @else
     <div dir="ltr" class="swiper tf-swiper" data-preview="4" data-tablet="3" data-mobile-sm="2" data-mobile="1" data-space="15" data-pagination="1" data-pagination-sm="2" data-pagination-md="3" data-pagination-lg="4">
         <div class="swiper-wrapper">

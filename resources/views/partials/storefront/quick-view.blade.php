@@ -94,9 +94,18 @@
         document.addEventListener('click', (event) => {
             const trigger = event.target.closest('[data-quick-view]');
 
-            if (trigger) {
-                fill(trigger);
+            if (! trigger) {
+                return;
             }
+
+            fill(trigger);
+
+            if (typeof bootstrap === 'undefined' || ! bootstrap.Modal) {
+                return;
+            }
+
+            event.preventDefault();
+            bootstrap.Modal.getOrCreateInstance(modal).show();
         });
 
         modal.addEventListener('show.bs.modal', (event) => {

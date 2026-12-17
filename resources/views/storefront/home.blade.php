@@ -6,6 +6,12 @@
         $chipper = $categories->firstWhere('slug', 'holzhacksler');
         $processor = $categories->firstWhere('slug', 'saegespaltautomaten');
         $generator = $categories->firstWhere('slug', 'diesel-stromerzeuger');
+        $featuredCategories = collect([$splitter, $chipper, $processor])->filter()->values();
+        $featuredProducts = $categories
+            ->flatMap(fn ($category) => $category->products)
+            ->unique('id')
+            ->sortBy('name')
+            ->values();
     @endphp
 
     <div class="flat-spacing-2 pb-0">
@@ -61,24 +67,28 @@
                 <h3 class="s-title mb-24">Maschinenprogramm</h3>
                 <p class="s-desc">Vier Fachbereiche für Forst, Holzaufbereitung und Energieversorgung.</p>
             </div>
-            <div dir="ltr" class="swiper tf-swiper" data-preview="4" data-tablet="4" data-mobile-sm="3" data-mobile="2" data-space="16" data-pagination="2" data-pagination-sm="3" data-pagination-md="4" data-pagination-lg="4">
-                <div class="swiper-wrapper">
-                    @foreach ($categories as $category)
-                        <div class="swiper-slide">
-                            <a href="{{ route('categories.show', $category) }}" class="category-v02 style-2 hover-img wow fadeInUpBlur">
-                                <div class="cate-image img-style">
-                                    <img loading="lazy" width="180" height="180" src="{{ asset($category->coverPath()) }}" alt="{{ $category->name }}">
-                                </div>
-                                <div class="cate-content">
-                                    <p class="cate-name cl-text-main h6 link-underline">{{ $category->name }}</p>
-                                    <p class="cate-count text-caption letter-space--1">{{ $category->products->count() }} {{ $category->products->count() === 1 ? 'Maschine' : 'Maschinen' }}</p>
-                                </div>
-                            </a>
-                        </div>
-                    @endforeach
+            @if ($categories->isEmpty())
+                @include('partials.storefront.catalog-empty', ['message' => __('ui.home.empty_categories')])
+            @else
+                <div dir="ltr" class="swiper tf-swiper" data-preview="4" data-tablet="4" data-mobile-sm="3" data-mobile="2" data-space="16" data-pagination="2" data-pagination-sm="3" data-pagination-md="4" data-pagination-lg="4">
+                    <div class="swiper-wrapper">
+                        @foreach ($categories as $category)
+                            <div class="swiper-slide">
+                                <a href="{{ route('categories.show', $category) }}" class="category-v02 style-2 hover-img wow fadeInUpBlur">
+                                    <div class="cate-image img-style">
+                                        <img loading="lazy" width="180" height="180" src="{{ asset($category->coverPath()) }}" alt="{{ $category->name }}">
+                                    </div>
+                                    <div class="cate-content">
+                                        <p class="cate-name cl-text-main h6 link-underline">{{ $category->name }}</p>
+                                        <p class="cate-count text-caption letter-space--1">{{ $category->products->count() }} {{ $category->products->count() === 1 ? 'Maschine' : 'Maschinen' }}</p>
+                                    </div>
+                                </a>
+                            </div>
+                        @endforeach
+                    </div>
+                    <div class="sw-line-default tf-sw-pagination"></div>
                 </div>
-                <div class="sw-line-default tf-sw-pagination"></div>
-            </div>
+            @endif
         </div>
     </div>
 
@@ -86,32 +96,35 @@
         <div class="container">
             <div class="sect-heading style-2 spacing-bottom-2 wow fadeInUpBlur">
                 <h3>Ausgewählte Maschinen</h3>
-                <div class="col-right overflow-auto text-nowrap">
-                    <ul class="list-tab-btn-v4 style-2" role="tablist">
-                        @foreach ([$splitter, $chipper, $processor] as $category)
-                            @if ($category)
+                @if ($featuredProducts->isNotEmpty())
+                    <div class="col-right overflow-auto text-nowrap">
+                        <ul class="list-tab-btn-v4 style-2" role="tablist">
+                            @foreach ($featuredCategories as $category)
                                 <li class="nav-tab-item" role="presentation">
                                     <a href="#tab-{{ $category->slug }}" data-bs-toggle="tab" @class(['tf-btn-tab fw-medium', 'active' => $loop->first]) role="tab">{{ $category->name }}</a>
                                 </li>
-                            @endif
-                        @endforeach
-                        <li class="nav-tab-item" role="presentation">
-                            <a href="#tab-all" data-bs-toggle="tab" class="tf-btn-tab fw-medium" role="tab">Alle Maschinen</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="tab-content">
-                @foreach ([$splitter, $chipper, $processor] as $category)
-                    @continue(! $category)
-                    <div @class(['tab-pane', 'active show' => $loop->first]) id="tab-{{ $category->slug }}" role="tabpanel">
-                        @include('partials.storefront.product-slider', ['products' => $category->products])
+                            @endforeach
+                            <li class="nav-tab-item" role="presentation">
+                                <a href="#tab-all" data-bs-toggle="tab" @class(['tf-btn-tab fw-medium', 'active' => $featuredCategories->isEmpty()]) role="tab">Alle Maschinen</a>
+                            </li>
+                        </ul>
                     </div>
-                @endforeach
-                <div class="tab-pane" id="tab-all" role="tabpanel">
-                    @include('partials.storefront.product-slider', ['products' => $categories->flatMap(fn ($category) => $category->products)->unique('id')->sortBy('name')->values()])
-                </div>
+                @endif
             </div>
+            @if ($featuredProducts->isEmpty())
+                @include('partials.storefront.catalog-empty', ['message' => __('ui.home.empty_products')])
+            @else
+                <div class="tab-content">
+                    @foreach ($featuredCategories as $category)
+                        <div @class(['tab-pane', 'active show' => $loop->first]) id="tab-{{ $category->slug }}" role="tabpanel">
+                            @include('partials.storefront.product-slider', ['products' => $category->products])
+                        </div>
+                    @endforeach
+                    <div @class(['tab-pane', 'active show' => $featuredCategories->isEmpty()]) id="tab-all" role="tabpanel">
+                        @include('partials.storefront.product-slider', ['products' => $featuredProducts])
+                    </div>
+                </div>
+            @endif
         </div>
     </div>
 

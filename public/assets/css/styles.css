@@ -6866,6 +6866,7 @@ header.header-sticky.scr-black {
 .modal-quickview .modal-content {
   width: 100%;
   display: flex;
+  flex-direction: column;
   justify-content: space-between;
   padding: 0;
   overflow: hidden;
@@ -6906,13 +6907,16 @@ header.header-sticky.scr-black {
     z-index: 3;
   }
   .modal-quickview .modal-content {
-    flex-direction: row;
+    flex-direction: row !important;
+    align-items: stretch;
   }
   .modal-quickview .modal-content .col-left {
     width: 45.5454545455%;
+    flex: 0 0 45.5454545455%;
   }
   .modal-quickview .modal-content .col-right {
     width: 54.4545454545%;
+    flex: 1 1 54.4545454545%;
   }
 }
 @media (min-width: 1200px) {

@@ -17,6 +17,8 @@ return [
         'company_text' => 'Abruzzo Macchine SRL è un\'azienda italiana e distribuisce macchine professionali per selvicoltura, lavorazione del legno e impieghi industriali.',
         'contact_title' => 'Richiesta e contatto',
         'contact_text' => 'Descrivete l\'impiego. Rispondiamo con una valutazione tecnica o un\'offerta.',
+        'empty_categories' => 'Nessuna categoria è ancora pubblicata.',
+        'empty_products' => 'Al momento non ci sono macchine pubblicate.',
     ],
     'advantages' => [
         'machines' => ['title' => 'Macchine professionali', 'text' => 'Attrezzature per foresta, legno ed energia.'],
@@ -68,9 +70,9 @@ return [
     ],
     'pages' => [
         'impressum' => 'Dati del fornitore. Indirizzo, registro e partita IVA saranno pubblicati quando saranno verificati.',
-        'datenschutz' => 'Le richieste di contatto vengono registrate per poter rispondere. Il testo completo seguirà con i dati verificati.',
-        'agb' => 'Le condizioni generali saranno pubblicate dopo la verifica legale.',
-        'widerruf' => 'L\'informativa sul recesso sarà pubblicata dopo la verifica dei dati legali.',
+        'datenschutz' => 'Quali dati vengono registrati per ordini e contatti, e per quale scopo.',
+        'agb' => 'Condizioni contrattuali e informazioni per il cliente di Abruzzo Macchine SRL.',
+        'widerruf' => 'Diritto di recesso dei consumatori e nota per gli ordini professionali.',
         'versand' => 'Le condizioni di consegna sono indicate per ogni macchina, quando esistono. Non c\'è un prezzo di spedizione forfettario.',
         'rueckgabe' => 'Reso e rimborso saranno descritti quando le condizioni saranno definite.',
     ],

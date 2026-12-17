@@ -41,7 +41,9 @@
                             <li><a href="{{ route('about') }}" class="text-caption fw-medium text-white_60 link-white link-underline">Unternehmen</a></li>
                             <li><a href="{{ route('checkout') }}" class="text-caption fw-medium text-white_60 link-white link-underline">Kasse</a></li>
                             <li><a href="{{ route('pages.impressum') }}" class="text-caption fw-medium text-white_60 link-white link-underline">Impressum</a></li>
-                            <li><a href="{{ route('pages.datenschutz') }}" class="text-caption fw-medium text-white_60 link-white link-underline">Datenschutz</a></li>
+                            <li><a href="{{ route('pages.agb') }}" class="text-caption fw-medium text-white_60 link-white link-underline">{{ config('shop.pages.agb') }}</a></li>
+                            <li><a href="{{ route('pages.widerruf') }}" class="text-caption fw-medium text-white_60 link-white link-underline">{{ config('shop.pages.widerruf') }}</a></li>
+                            <li><a href="{{ route('pages.datenschutz') }}" class="text-caption fw-medium text-white_60 link-white link-underline">{{ config('shop.pages.datenschutz') }}</a></li>
                             <li><a href="{{ route('pages.versand') }}" class="text-caption fw-medium text-white_60 link-white link-underline">Versand</a></li>
                         </ul>
                     </div>

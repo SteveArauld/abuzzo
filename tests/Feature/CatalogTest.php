@@ -34,7 +34,20 @@ class CatalogTest extends TestCase
             ->assertSee('Sägespaltautomaten', false)
             ->assertSee('Diesel Stromerzeuger', false)
             ->assertSee('Lieferung nach Deutschland', false)
-            ->assertSee('styles.css', false);
+            ->assertSee('styles.css', false)
+            ->assertSee('Derzeit sind keine Maschinen veröffentlicht.', false)
+            ->assertSee('icon-Box', false);
+    }
+
+    public function test_home_shows_empty_zones_when_no_category_or_product_exists(): void
+    {
+        Category::query()->delete();
+
+        $this->get(route('home'))
+            ->assertOk()
+            ->assertSee('Noch keine Kategorien veröffentlicht.', false)
+            ->assertSee('Derzeit sind keine Maschinen veröffentlicht.', false)
+            ->assertSee('catalog-empty', false);
     }
 
     public function test_category_pages_are_reachable_and_empty_without_a_catalog(): void
@@ -188,6 +201,34 @@ class CatalogTest extends TestCase
             ->assertSee('25000.00 EUR', false)
             ->assertSee(route('products.show', [$category, $product]), false)
             ->assertDontSee('<g:shipping>', false);
+    }
+
+    public function test_required_legal_pages_are_linked_and_describe_the_shop(): void
+    {
+        $this->get(route('home'))
+            ->assertOk()
+            ->assertSee('AGB und Kundeninformationen', false)
+            ->assertSee('Widerrufsbelehrung', false)
+            ->assertSee('Datenschutzerklärung', false)
+            ->assertSee(route('pages.agb'), false)
+            ->assertSee(route('pages.widerruf'), false)
+            ->assertSee(route('pages.datenschutz'), false);
+
+        $this->get(route('pages.agb'))
+            ->assertOk()
+            ->assertSee('AGB und Kundeninformationen', false)
+            ->assertSee('Kaufanfrage', false)
+            ->assertDontSee('DE123', false);
+
+        $this->get(route('pages.widerruf'))
+            ->assertOk()
+            ->assertSee('14 Tagen', false)
+            ->assertSee('gewerbliche Tätigkeit', false);
+
+        $this->get(route('pages.datenschutz'))
+            ->assertOk()
+            ->assertSee('Bestellnummer', false)
+            ->assertSee('Anwendungsdatenbank', false);
     }
 
     public function test_impressum_lists_missing_legal_data_without_inventing_it(): void

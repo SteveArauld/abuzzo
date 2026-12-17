@@ -220,6 +220,11 @@
                             <p class="text-body-s cl-text-7">Legen Sie zuerst Maschinen in den Warenkorb. Ein Konto ist dafür nicht nötig.</p>
                             <a href="{{ route('shop') }}" class="tf-btn btn-green gr-2 size2 mt-16">Maschinen entdecken</a>
                         </div>
+                        <p class="text-caption cl-text-7 mt-16">
+                            <a href="{{ route('pages.agb') }}" class="link-underline">{{ config('shop.pages.agb') }}</a>,
+                            <a href="{{ route('pages.widerruf') }}" class="link-underline">{{ config('shop.pages.widerruf') }}</a>,
+                            <a href="{{ route('pages.datenschutz') }}" class="link-underline">{{ config('shop.pages.datenschutz') }}</a>
+                        </p>
                     </div>
                     <div class="col-lg-5">
                         <div class="tf-page-cart-sidebar">

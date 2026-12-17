@@ -30,8 +30,8 @@ return [
 
     'pages' => [
         'impressum' => 'Impressum',
-        'datenschutz' => 'Datenschutz',
-        'agb' => 'Allgemeine Geschäftsbedingungen',
+        'datenschutz' => 'Datenschutzerklärung',
+        'agb' => 'AGB und Kundeninformationen',
         'widerruf' => 'Widerrufsbelehrung',
         'versand' => 'Versand und Lieferung',
         'rueckgabe' => 'Rückgabe und Erstattung',

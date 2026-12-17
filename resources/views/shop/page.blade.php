@@ -23,6 +23,8 @@
                 @if ($key === 'about')
                     <p class="text-body-s cl-text-7 mb-16">{{ __('ui.legal.about') }}</p>
                     <p class="text-body-s cl-text-7 mb-24">{{ __('ui.home.company_text') }}</p>
+                @elseif (view()->exists('partials.legal.'.$key))
+                    @include('partials.legal.'.$key)
                 @else
                     <p class="text-body-s cl-text-7 mb-16">{{ __('ui.pages.'.$key) }}</p>
                     <p class="text-body-s cl-text-7 mb-24">{{ __('ui.legal.pending') }}</p>
