@@ -151,21 +151,50 @@
 
 @push('scripts')
     <script>
+        const shopGrid = document.getElementById('gridLayout');
+        const shopList = document.getElementById('listLayout');
+        let shopLayoutChosen = false;
+
+        function shopLayoutForWidth() {
+            if (window.innerWidth < 360) {
+                return 'tf-col-1';
+            }
+            if (window.innerWidth < 768) {
+                return 'tf-col-2';
+            }
+            if (window.innerWidth < 1200) {
+                return 'tf-col-3';
+            }
+
+            return 'tf-col-4';
+        }
+
+        function applyShopLayout(layout) {
+            document.querySelectorAll('.tf-view-layout-switch').forEach((item) => {
+                item.classList.toggle('active', item.dataset.valueLayout === layout);
+            });
+            if (layout === 'list') {
+                shopList.style.display = '';
+                shopGrid.style.display = 'none';
+                return;
+            }
+            shopList.style.display = 'none';
+            shopGrid.style.display = '';
+            shopGrid.className = 'wrapper-shop tf-grid-layout ' + layout;
+        }
+
         document.querySelectorAll('.tf-view-layout-switch').forEach((button) => {
             button.addEventListener('click', () => {
-                document.querySelectorAll('.tf-view-layout-switch').forEach((item) => item.classList.remove('active'));
-                button.classList.add('active');
-                const grid = document.getElementById('gridLayout');
-                const list = document.getElementById('listLayout');
-                if (button.dataset.valueLayout === 'list') {
-                    list.style.display = '';
-                    grid.style.display = 'none';
-                    return;
-                }
-                list.style.display = 'none';
-                grid.style.display = '';
-                grid.className = 'wrapper-shop tf-grid-layout ' + button.dataset.valueLayout;
+                shopLayoutChosen = true;
+                applyShopLayout(button.dataset.valueLayout);
             });
+        });
+
+        applyShopLayout(shopLayoutForWidth());
+        window.addEventListener('resize', () => {
+            if (! shopLayoutChosen && shopGrid.style.display !== 'none') {
+                applyShopLayout(shopLayoutForWidth());
+            }
         });
     </script>
 @endpush

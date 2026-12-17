@@ -23,6 +23,7 @@
     <link rel="stylesheet" href="{{ asset('assets/css/animate.css') }}">
     @stack('styles')
     <link rel="stylesheet" href="{{ asset('assets/css/styles.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/storefront-responsive.css') }}">
     <link rel="shortcut icon" href="{{ asset('assets/images/logo/favicon.png?v=2') }}">
     <link rel="apple-touch-icon-precomposed" href="{{ asset('assets/images/logo/favicon.png?v=2') }}">
 </head>
@@ -48,6 +49,7 @@
 
     @include('partials.storefront.mobile-menu')
     @include('partials.storefront.cart-drawer')
+    @include('partials.storefront.quick-view')
     @include('partials.storefront.scripts')
     @include('partials.storefront.cart-script')
     @stack('scripts')

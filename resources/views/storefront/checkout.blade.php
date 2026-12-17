@@ -34,8 +34,10 @@
             width: 100%;
         }
 
-        .tf-checkout-cart-main .checkout-step-body .tf-grid-layout.sm-col-2 {
-            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        @media (min-width: 576px) {
+            .tf-checkout-cart-main .checkout-step-body .tf-grid-layout.sm-col-2 {
+                grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+            }
         }
 
         #delivery-address {
