@@ -1,0 +1,37 @@
+{
+  "name": "Benzin-Häcksler Hahn & Sohn Cedrus RB02PRO",
+  "sku": "13502",
+  "brand": null,
+  "description": "Benzin-Häcksler Hahn & Sohn Cedrus RB02PRO. Max. Astdurchmesser: 120 mmGewicht: 147,5 kg\r\nMotor: Loncing LC170F",
+  "description_html": "",
+  "price": 1314.0,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {
+    "Kategorie :": "Häcksler",
+    "Garantie :": "2 Jahre",
+    "Gewicht :": "147 kg",
+    "EAN :": "5903228182556",
+    "Arbeitsklingen :": "2 x 150 mm",
+    "Trommelgröße :": "350 mm",
+    "Einlassöffnung :": "148x223 mm",
+    "Abmessungen der Zuführung :": "450x378 mm",
+    "Höhe des Trichters :": "87 cm",
+    "Abmessungen der Box :": "910x565x860 mm",
+    "Maximale Motorleistung :": "4,4 kW bei 3600 U/min",
+    "Abmessungen (L x B x H) :": "2279x651x1166 mm",
+    "Hubraum :": "212 cm³",
+    "Motormodell :": "Loncin LC170F",
+    "Weitere Vorteile :": "Kugelscharnier",
+    "Abzweigdurchmesser :": "max. 120 mm"
+  },
+  "source_url": "https://www.hahn-profis.de/hahn-sohn-cedrus-rb02pro-astbrecher/",
+  "image_urls": [
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/11429-20_snimek-obrazovky-2024-06-20-v--11-38-39.png?ff=1&x=1024&y=768&q=85&ts=67e5296e&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/hacksler/",
+  "category_label": "holzhaecksler",
+  "images": [
+    "products/hahn-profis-de/benzin-h-cksler-hahn-sohn-cedrus-rb02pro/1.png"
+  ]
+}

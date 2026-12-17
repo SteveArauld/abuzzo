@@ -1,0 +1,53 @@
+{
+  "name": "LUMAG Elektro-Trommelhäcksler RAMBO-HC10E",
+  "sku": "LUMAG RAMBOHC10E",
+  "brand": "LUMAG",
+  "description": "Aststärke Ø, max. 50 mm · Motorleistung, max. 2,2 kW · Betriebsspannung 230V / 50Hz",
+  "description_html": "",
+  "price": 866.0,
+  "currency": "EUR",
+  "availability": "InStock",
+  "specs": {
+    "Merkmal": "Wert",
+    "Antrieb / Motor": "Einphasen-Elektromotor",
+    "Betriebsspannung": "230V / 50Hz",
+    "Motorleistung, max.": "2,2 kW",
+    "Betriebsart": "S6 40%",
+    "Motordrehzahl": "2.800 1/min",
+    "Motorschutz": "JA",
+    "Aststärke Ø, max.": "50 mm",
+    "Drehzahl der Messer": "1.800 1/min",
+    "Gewicht (netto / brutto)": "105 / 118 kg",
+    "Verpackung (L/B/H)": "880 / 565 / 840 mm",
+    "Baumaße (L/B/H)": "1670 / 570 / 1060 mm",
+    "EAN": "4047424006085"
+  },
+  "source_url": "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler/lumag-rambohc10e-detail",
+  "image_urls": [
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/lumag/Lumag_RAMBOHC10E_1.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/lumag/Lumag_RAMBOHC10E_2.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/lumag/Lumag_RAMBOHC10E_3.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/resized/lumag/Lumag_RAMBOHC10E_1_600x600.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/resized/lumag/Lumag_RAMBOHC10E_2_600x600.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/resized/lumag/Lumag_RAMBOHC10E_3_600x600.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/resized/lumag/Lumag_RAMBOHC10E_4_600x600.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/resized/lumag/Lumag_RAMBOHC10E_5_600x600.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/resized/lumag/Lumag_RAMBOHC10E_6_600x600.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/resized/lumag/Lumag_RAMBOHC10E_1_225x225.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/resized/lumag/Lumag_RAMBOHC10E_2_225x225.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/resized/lumag/Lumag_RAMBOHC10E_3_225x225.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/resized/lumag/Lumag_RAMBOHC10E_4_225x225.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/resized/lumag/Lumag_RAMBOHC10E_5_225x225.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/product/resized/lumag/Lumag_RAMBOHC10E_6_225x225.jpg",
+    "https://www.profi-bau-shop.de/images/stories/virtuemart/manufacturer/resized/logo_lumag-v1106_225x225.jpg"
+  ],
+  "category_url": "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler",
+  "category_label": "holzhaecksler",
+  "images": [
+    "products/profi-bau-shop-de/lumag-elektro-trommelh-cksler-rambo-hc10e/1.jpg",
+    "products/profi-bau-shop-de/lumag-elektro-trommelh-cksler-rambo-hc10e/2.jpg",
+    "products/profi-bau-shop-de/lumag-elektro-trommelh-cksler-rambo-hc10e/3.jpg",
+    "products/profi-bau-shop-de/lumag-elektro-trommelh-cksler-rambo-hc10e/4.jpg",
+    "products/profi-bau-shop-de/lumag-elektro-trommelh-cksler-rambo-hc10e/5.jpg"
+  ]
+}

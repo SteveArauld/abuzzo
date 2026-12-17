@@ -113,11 +113,22 @@ class ProductCatalogSeeder extends Seeder
             return 'saegespaltautomaten';
         }
 
-        return match ($item['category_label'] ?? '') {
-            'haecksler' => 'holzhacksler',
-            'stromerzeuger' => 'diesel-stromerzeuger',
-            default => 'holzspalter',
+        return match ($this->categoryLabel($item['category_label'] ?? null)) {
+            'holzhaecksler', 'haecksler', 'holzhacksler' => 'holzhacksler',
+            'diesel-stromerzeuger', 'stromerzeuger' => 'diesel-stromerzeuger',
+            'holzspalter' => 'holzspalter',
+            'saegespaltautomaten' => 'saegespaltautomaten',
+            default => '',
         };
+    }
+
+    private function categoryLabel(mixed $label): string
+    {
+        if (! is_string($label)) {
+            return '';
+        }
+
+        return str_replace('_', '-', mb_strtolower(trim($label)));
     }
 
     /**

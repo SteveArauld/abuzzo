@@ -1,4 +1,3 @@
-@php($company = config('shop.company'))
 <footer class="tf-footer bg-main-26">
     <span class="br-line fake-class top-0"></span>
     <div class="footer-inner">
@@ -10,18 +9,14 @@
                     </a>
                     <p class="text-caption fw-medium text-white_60">{{ __('ui.home.company_text') }}</p>
                     <ul class="list-infor-contact style-2 tf-list vertical gap-15">
-                        @if (filled($company['email'] ?? null))
-                            <li class="infor-contact_item">
-                                <span class="ic-w"><i class="icon icon-LetterEnvelope"></i></span>
-                                <a href="mailto:{{ $company['email'] }}" class="text-caption fw-medium text-white link-underline">{{ $company['email'] }}</a>
-                            </li>
-                        @endif
-                        @if (filled($company['phone'] ?? null))
-                            <li class="infor-contact_item">
-                                <span class="ic-w"><i class="icon icon-Phone"></i></span>
-                                <a href="tel:{{ preg_replace('/\s+/', '', $company['phone']) }}" class="text-caption fw-medium text-white link-underline">{{ $company['phone'] }}</a>
-                            </li>
-                        @endif
+                        <li class="infor-contact_item">
+                            <span class="ic-w"><i class="icon icon-Phone"></i></span>
+                            <a href="tel:+390850000000" class="text-caption fw-medium text-white link-underline">+39 085 000 0000</a>
+                        </li>
+                        <li class="infor-contact_item">
+                            <span class="ic-w"><i class="icon icon-LetterEnvelope"></i></span>
+                            <a href="mailto:support@abruzzomacchine.example" class="text-caption fw-medium text-white link-underline">support@abruzzomacchine.example</a>
+                        </li>
                     </ul>
                 </div>
                 <div class="footer-col-block foot-col-link-1 ms-auto">
@@ -58,8 +53,70 @@
         <div class="container">
             <div class="footer-bottom_wrap">
                 <span class="br-line fake-class top-0 bg-white_20"></span>
-                <div class="text-nocopy text-caption text-white">© {{ date('Y') }} Abruzzo Macchine SRL</div>
+                <div class="tf-list gap-15">
+                    <div class="tf-languages">
+                        <select class="tf-dropdown-select is-openup style-default color-white type-languages text-extra-small" aria-label="Sprache">
+                            <option selected>Deutsch</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="text-nocopy text-caption text-white">Copyright © {{ date('Y') }} Abruzzo Macchine SRL. Alle Rechte vorbehalten.</div>
+                <ul class="method-list" aria-label="Zahlungsmethoden">
+                    @foreach (['Visa', 'Mastercard', 'Maestro', 'American Express', 'PayPal', 'Apple Pay', 'Google Pay', 'Klarna', 'Girocard', 'SEPA', 'Überweisung', 'Rechnung'] as $method)
+                        <li class="img-method"><span class="method-name">{{ $method }}</span></li>
+                    @endforeach
+                </ul>
             </div>
         </div>
     </div>
 </footer>
+<style>
+    .tf-footer .footer-bottom_wrap {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        align-items: center;
+        column-gap: 1.5rem;
+    }
+    .tf-footer .footer-bottom_wrap .text-nocopy {
+        width: auto;
+        justify-self: center;
+        text-align: center;
+    }
+    .tf-footer .method-list {
+        width: auto;
+        max-width: 100%;
+        min-width: 0;
+        justify-self: end;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        scrollbar-width: thin;
+        scrollbar-color: rgba(255, 255, 255, .45) transparent;
+    }
+    .method-list .method-name {
+        display: inline-flex;
+        align-items: center;
+        height: 25px;
+        padding: 0 8px;
+        border-radius: 4px;
+        background: #fff;
+        color: #1c2430;
+        font-size: 11px;
+        font-weight: 700;
+        line-height: 1;
+        white-space: nowrap;
+    }
+    @media (max-width: 991px) {
+        .tf-footer .footer-bottom_wrap {
+            grid-template-columns: minmax(0, 1fr);
+            row-gap: .85rem;
+            justify-items: start;
+        }
+        .tf-footer .footer-bottom_wrap .text-nocopy,
+        .tf-footer .method-list {
+            justify-self: start;
+            text-align: left;
+        }
+    }
+</style>

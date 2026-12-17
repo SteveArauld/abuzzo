@@ -1,0 +1,34 @@
+{
+  "name": "Benzin-Häcksler Hahn & Sohn Cedrus RB03",
+  "sku": "16378",
+  "brand": null,
+  "description": "Benzin-Häcksler Hahn & Sohn Cedrus RB03. Max. Astdurchmesser: 120 mmGewicht: 200 kg\r\nMotor: Loncing G420F",
+  "description_html": "",
+  "price": 1598.0,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {
+    "Kategorie :": "Häcksler",
+    "Garantie :": "2 Jahre",
+    "Gewicht :": "185 kg",
+    "EAN :": "5903228180620",
+    "Motor :": "Loncin G420F",
+    "Kraftwerk :": "Benzin, Viertakt",
+    "Motorleistung :": "9,0 kW / 3600 U/min",
+    "Maximaler Durchmesser der Äste :": "120 mm",
+    "Anzahl der Blätter :": "2 (300 mm)",
+    "Brechleistung :": "4-6 m³/h",
+    "Gesamthöhe :": "1460 mm",
+    "Gesamtlänge :": "1850 mm",
+    "Breite :": "800 mm"
+  },
+  "source_url": "https://www.hahn-profis.de/benzin-hacksler-hahn-sohn-cedrus-rb03/",
+  "image_urls": [
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/11435-15_cedrb03-01.jpg?ff=1&x=1024&y=768&q=85&ts=67e52970&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+  "category_label": "holzspalter",
+  "images": [
+    "products/hahn-profis-de/benzin-h-cksler-hahn-sohn-cedrus-rb03/1.jpg"
+  ]
+}

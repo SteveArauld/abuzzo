@@ -1,0 +1,47 @@
+{
+  "name": "Benzin-Häcksler Hahn & Sohn Cedrus RB05PRO-HE",
+  "sku": "13097",
+  "brand": null,
+  "description": "Benzin-Häcksler Hahn & Sohn Cedrus RB05PRO-HE. Max. Astdurchmesser: 120 mmGewicht: 293 kg\r\nMotor: Loncing G420F e-start",
+  "description_html": "",
+  "price": 3811.0,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {
+    "Kategorie :": "Häcksler",
+    "Garantie :": "2 Jahre",
+    "Gewicht :": "293 kg",
+    "EAN :": "5903228180941",
+    "Kapacita palivové nádrže :": "0 - 10 l",
+    "Objem olejové nádrže :": "0 - 2l",
+    "Motorhersteller :": "LONCIN",
+    "Motormodell :": "G420F e-start",
+    "Hubraum :": "420 cm³",
+    "Maximale Motorleistung :": "15 PS",
+    "Hydraulische Zuführung :": "Ja, mit Geschwindigkeitsregelung",
+    "Hydraulisches System :": "4 l",
+    "Abmessungen der Klinge :": "4200x1500x2200 mm",
+    "Sicherheitsschalter :": "Benzin mit Oktanzahl 90-95",
+    "Messergeschwindigkeit :": "KS ECO 2000",
+    "Maximale Leistung :": "4m3/h - 6m3/h",
+    "Anlasser :": "elektrisch, manuell",
+    "Radgröße (vorne/hinten) :": "16x6.5-8",
+    "Radlager :": "Ja, Brennpunkt",
+    "Antriebsgetriebe :": "2 Keilriemen",
+    "Fassungsvermögen des Öltanks :": "1,1 l",
+    "Vorschubwalzengeschwindigkeit :": "0 - 600 U/min, max 240 NM",
+    "Welle :": "Lager mit Schmiernippel",
+    "Schneidemesser :": "2 Messerklingen + 1 Antischärfemesser + 10 Zerkleinerungsklingen",
+    "Astdurchmesser :": "120 mm",
+    "Fassungsvermögen des Kraftstofftanks :": "6,5 l"
+  },
+  "source_url": "https://www.hahn-profis.de/hahn-sohn-cedrus-rb05pro-he-astbrecher/",
+  "image_urls": [
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/11426_cedrb05pro-he-01.jpg?ff=1&x=1024&y=768&q=85&ts=681df1cd&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/hacksler/",
+  "category_label": "holzhaecksler",
+  "images": [
+    "products/hahn-profis-de/benzin-h-cksler-hahn-sohn-cedrus-rb05pro-he/1.jpg"
+  ]
+}

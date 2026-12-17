@@ -1,0 +1,35 @@
+{
+  "name": "Elektrischer Holzspalter Hahn & Sohn Cedrus LS10V",
+  "sku": "13070",
+  "brand": null,
+  "description": "Elektrischer Holzspalter Hahn & Sohn Cedrus LS10V. Maximale Spaltkraft: 22 TonnenMaximale Stammlänge: 1100 mmMaximaler Stammdurchmesser: 350 mm",
+  "description_html": "",
+  "price": 2246.0,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {
+    "Kategorie :": "Holzspalter",
+    "Garantie :": "2 Jahre",
+    "Gewicht :": "309 kg",
+    "EAN :": "5903228180514",
+    "Fassungsvermögen des Öltanks :": "24 l",
+    "Maximale Länge des Holzes :": "110 cm",
+    "Maximaler Durchmesser des Holzes :": "35 cm",
+    "Motortyp :": "Elektrisch",
+    "Motorleistung :": "5100 W",
+    "Schleppkapazität :": "22 Tonnen",
+    "Hydraulischer Druck, Mpa :": "24,9 Mpa",
+    "Schwingungspegel :": "2,5 (m/s2) awh",
+    "Spannung/Frequenz :": "400V/ 50Hz",
+    "Geräuschpegel :": "75 db"
+  },
+  "source_url": "https://www.hahn-profis.de/elektrischer-holzspalter-hahn-sohn-cedrus-ls10v/",
+  "image_urls": [
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/11456-12_snimek-obrazovky-2024-05-02-v--8-06-36.png?ff=1&x=1024&y=768&q=85&ts=67e52973&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/holzspalter/",
+  "category_label": "holzspalter",
+  "images": [
+    "products/hahn-profis-de/elektrischer-holzspalter-hahn-sohn-cedrus-ls10v/1.png"
+  ]
+}

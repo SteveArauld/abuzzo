@@ -1,34 +1,58 @@
 <div class="tf-topbar bg-main-26 sm-d-none">
     <span class="br-line fake-class bottom-0 bg-white_10"></span>
-    <div class="container">
-        <div class="tf-btn-swiper-main mx-auto">
-            <div class="text-white fs-18 nav-prev-swiper">
-                <i class="icon icon-ArrowCaretLeft"></i>
-            </div>
-            <div dir="ltr" class="swiper tf-swiper swiper-topbar" data-touch="false" data-auto="true" data-loop="true" data-speed="1500">
-                <div class="swiper-wrapper">
-                    <div class="swiper-slide">
-                        <div class="text-adver text-white text-caption">
-                            Professionelle Maschinen für Forstwirtschaft und Industrie
-                            <span class="br-line bg-white"></span>
-                            <a href="{{ route('shop') }}" class="fw-semibold link-underline">Maschinen entdecken</a>
+    <div class="container-full">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <div class="tf-btn-swiper-main">
+                    <div class="text-white fs-18 nav-prev-swiper">
+                        <i class="icon icon-ArrowCaretLeft"></i>
+                    </div>
+                    <div dir="ltr" class="swiper tf-swiper swiper-topbar" data-touch="false" data-auto="true" data-loop="true" data-speed="1500">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="text-adver text-white text-caption">
+                                    Professionelle Maschinen für Forstwirtschaft und Industrie
+                                    <span class="br-line bg-white"></span>
+                                    <a href="{{ route('shop') }}" class="fw-semibold link-underline">Maschinen entdecken</a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="text-adver text-white text-caption">
+                                    Bestellung ohne Konto, direkt aus dem Warenkorb.
+                                    <span class="br-line bg-white"></span>
+                                    <a href="{{ route('checkout') }}" class="fw-semibold link-underline">Zur Kasse</a>
+                                </div>
+                            </div>
                         </div>
                     </div>
-                    <div class="swiper-slide">
-                        <div class="text-adver text-white text-caption">
-                            Bestellung ohne Konto, direkt aus dem Warenkorb.
-                            <span class="br-line bg-white"></span>
-                            <a href="{{ route('checkout') }}" class="fw-semibold link-underline">Zur Kasse</a>
-                        </div>
+                    <div class="text-white fs-18 nav-next-swiper">
+                        <i class="icon icon-ArrowCaretRight"></i>
                     </div>
                 </div>
             </div>
-            <div class="text-white fs-18 nav-next-swiper">
-                <i class="icon icon-ArrowCaretRight"></i>
+            <div class="col-lg-6 d-none d-lg-block">
+                <div class="tf-list justify-content-end">
+                    <div class="tf-languages">
+                        <select class="tf-dropdown-select style-default color-white type-languages text-caption" aria-label="Sprache">
+                            <option selected>Deutsch</option>
+                        </select>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
 </div>
+<style>
+    .tf-topbar .tf-btn-swiper-main {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+    }
+    .tf-topbar .swiper-topbar .text-adver {
+        justify-content: flex-start;
+        text-align: left;
+    }
+</style>
 
 <header class="tf-header header-v3">
     <div class="header-inner bg-main-26">

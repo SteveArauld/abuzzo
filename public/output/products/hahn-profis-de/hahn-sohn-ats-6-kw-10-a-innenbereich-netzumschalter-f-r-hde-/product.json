@@ -1,0 +1,35 @@
+{
+  "name": "Hahn & Sohn ATS 6 kW / 10 A – Innenbereich - Netzumschalter für HDE 9300SS3",
+  "sku": "19660",
+  "brand": null,
+  "description": "Hahn & Sohn ATS 6 kW / 10 A – Innenbereich - Netzumschalter für HDE 9300SS3. \r\n\r\nAutomatischer Netzumschalter (ATS) Hahn & Sohn 6 kW / 10 A dient zum automatischen Umschalten der Stromversorgung zwischen dem öffentlichen Stromnetz und dem Stromerzeuger bei einem Stromausfall. Er gewährleistet den vollautomatischen…",
+  "description_html": "",
+  "price": 128.0,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {
+    "Kategorie :": "ATS",
+    "Garantie :": "2 Jahre",
+    "Gewicht :": "8 kg",
+    "Gerätetyp :": "Automatischer Schalter (ATS)",
+    "Kompatibilität :": "Dieselgenerator Hahn & Sohn HDE 9300SS3",
+    "Nennstrom :": "10 A",
+    "Spannung :": "230 / 400 V",
+    "Frequenz :": "50 Hz",
+    "Betriebsmodi :": "Automatisch / Manuell",
+    "Generatorsteuerung :": "Start/Stopp",
+    "Statusanzeige :": "LED-Anzeigen",
+    "Aufladen der Generatorbatterie :": "Ja (integriert)",
+    "Konstruktion :": "Metallgehäuse",
+    "Montage :": "Wandmontage, Innenbereich"
+  },
+  "source_url": "https://www.hahn-profis.de/hahn-sohn-ats-6-kw-10-a---innenbereich/",
+  "image_urls": [
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/16245_ats.png?ff=1&x=1024&y=768&q=85&ts=69650756&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-9300ss3/",
+  "category_label": "diesel_stromerzeuger",
+  "images": [
+    "products/hahn-profis-de/hahn-sohn-ats-6-kw-10-a-innenbereich-netzumschalter-f-r-hde-/1.png"
+  ]
+}

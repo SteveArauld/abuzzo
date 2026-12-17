@@ -1,0 +1,35 @@
+{
+  "name": "Benzin-Häcksler Hahn & Sohn Cedrus RB02",
+  "sku": "16375",
+  "brand": null,
+  "description": "Benzin-Häcksler Hahn & Sohn Cedrus RB02. Max. Astdurchmesser: 100 mmGewicht: 108 kg\r\nMotor: Loncing G200F",
+  "description_html": "",
+  "price": 890.0,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {
+    "Kategorie :": "Häcksler",
+    "Garantie :": "2 Jahre",
+    "Gewicht :": "85 kg",
+    "EAN :": "5903228180613",
+    "Modell :": "Cedrus CEDRB02",
+    "Motor :": "Loncin G200F",
+    "Motortyp :": "Viertakt, Benzin",
+    "Hubraum :": "196 cm³",
+    "Motorleistung :": "4,1 kW bei 3600 U/min",
+    "Maximaler Durchmesser der Äste :": "100 mm",
+    "Anzahl von Messern :": "2 Stück",
+    "Abmessungen der Klinge :": "150 mm",
+    "Brechleistung :": "3-5 m³/h",
+    "Abmessungen :": "870 x 555 x 850 mm"
+  },
+  "source_url": "https://www.hahn-profis.de/benzin-hacksler-hahn-sohn-cedrus-rb02/",
+  "image_urls": [
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/11432-14_cedrb02-01.jpg?ff=1&x=1024&y=768&q=85&ts=67e5296f&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+  "category_label": "holzspalter",
+  "images": [
+    "products/hahn-profis-de/benzin-h-cksler-hahn-sohn-cedrus-rb02/1.jpg"
+  ]
+}

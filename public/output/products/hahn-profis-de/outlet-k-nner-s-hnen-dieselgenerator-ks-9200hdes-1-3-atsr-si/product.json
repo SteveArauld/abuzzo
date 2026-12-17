@@ -1,0 +1,52 @@
+{
+  "name": "OUTLET – Könner & Söhnen Dieselgenerator KS 9200HDES-1/3 ATSR Silent",
+  "sku": "OUTLET-2026-11-9",
+  "brand": null,
+  "description": "OUTLET – Könner & Söhnen Dieselgenerator KS 9200HDES-1/3 ATSR Silent. Optischer Zustand: funktionsfähig, befüllt, abgerieben Anzahl MTH: 0Karton: neinZubehör: nein",
+  "description_html": "",
+  "price": 2268.3,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {
+    "Kategorie :": "Outlet",
+    "Garantie :": "1 Jahr",
+    "Gewicht :": "168 kg",
+    "Nennleistung des Generators :": "6 kW",
+    "Nennleistung des Generators 3F :": "7 kW",
+    "Maximale Leistung des Generators :": "6,5 kW",
+    "Maximale Leistung des Generators 3F :": "7,5 kW",
+    "Spannung :": "230/400 V",
+    "Anlasser :": "elektrisch",
+    "Fassungsvermögen des Kraftstofftanks des Generators :": "20 l",
+    "Frequenz, Hz :": "50",
+    "Strom, A (max) :": "28.26/13.54",
+    "Steckdosen :": "1×16A(400V), 1×32А(230V)",
+    "Durchschnittliche Arbeitszeit (50 % der Vollzeitstelle), h :": "11,1",
+    "LED-Anzeige :": "Spannung, Frequenz, Betriebsdauer",
+    "Schallpegel Lpa (7 m)/Lwa, dB :": "69/94",
+    "12-V-Steckdose, A :": "12 / 8,3",
+    "Motormodell :": "KS 520HD",
+    "Motortyp :": "Diesel, Einzylinder, Viertakt, luftgekühlt",
+    "Motorleistung, PS, kW :": "18,0/13,24",
+    "Fassungsvermögen der Ölwanne, l :": "1,65",
+    "Hubraum des Motors, cm³ :": "498",
+    "Ausgangsleistungsregler :": "AVR",
+    "Leistungsfaktor, cos φ :": "1 (230 V)/0,8 (400 V)",
+    "Vorwärmen :": "+",
+    "Batterie, Ah :": "30",
+    "ATS-Ausgang :": "+",
+    "Innenmaße (L × B × H), mm :": "900 × 545 × 905",
+    "Außenmaße (L × B × H), mm :": "960 × 570 × 985",
+    "Schutzklasse, IP :": "23M",
+    "Gewicht der Batterie :": "7,8 kg"
+  },
+  "source_url": "https://www.hahn-profis.de/outlet---konner-sohnen-dieselgenerator-ks-9200hdes-1-3-atsr-silent/",
+  "image_urls": [
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/17451_21097-1-outlet-konner-sohnen-naftova-elektrocentrala-ks-9200hdes-1-3-atsr-silent.jpg?ff=1&x=1024&y=768&q=85&ts=6aa29f6c&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/diesel-generatoren-2/",
+  "category_label": "diesel_stromerzeuger",
+  "images": [
+    "products/hahn-profis-de/outlet-k-nner-s-hnen-dieselgenerator-ks-9200hdes-1-3-atsr-si/1.jpg"
+  ]
+}

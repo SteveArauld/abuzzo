@@ -1,0 +1,22 @@
+{
+  "name": "230 V",
+  "sku": null,
+  "brand": null,
+  "description": "230 V, Hahn Profis",
+  "description_html": "",
+  "price": 7.4,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {},
+  "source_url": "https://www.hahn-profis.de/230-v-2/",
+  "image_urls": [
+    "https://www.hahn-profis.de/user/categories/orig/3324-1.png",
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/3324_ks-6100hde-02.jpg?ff=1&x=1024&y=768&q=85&ts=647dc7e4&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/diesel-generatoren-2/",
+  "category_label": "diesel_stromerzeuger",
+  "images": [
+    "products/hahn-profis-de/230-v/1.png",
+    "products/hahn-profis-de/230-v/2.jpg"
+  ]
+}

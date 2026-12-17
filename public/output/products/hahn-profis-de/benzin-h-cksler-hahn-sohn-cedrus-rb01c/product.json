@@ -1,0 +1,38 @@
+{
+  "name": "Benzin-Häcksler Hahn & Sohn Cedrus RB01C",
+  "sku": "16978",
+  "brand": null,
+  "description": "Benzin-Häcksler Hahn & Sohn Cedrus RB01C. Max. Astdurchmesser: 50 mmGewicht: 51 kg\r\nMotor: Loncing G200F",
+  "description_html": "",
+  "price": 464.0,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {
+    "Kategorie :": "Häcksler",
+    "Garantie :": "2 Jahre",
+    "Gewicht :": "51 kg",
+    "EAN :": "5906434229008",
+    "Modell :": "Cedrus CEDRB01C",
+    "Motortyp :": "Loncin G200F, Viertakt",
+    "Motorleistung :": "4,1 kW / 3600 U/min",
+    "Hubraum :": "196 cm³",
+    "Start :": "Handstart (Rückstoß)",
+    "Max. Astdurchmesser :": "50 mm",
+    "Schneidsystem :": "Trommel: 2 Messer + 1 Amboss",
+    "Material der Klingen :": "Cr12-Stahl",
+    "Volumen des Holzspäne-Behälters :": "65 Liter",
+    "Räder :": "10“ Gummi",
+    "Abmessungen des Korbs (LxBxH) :": "400 × 390 × 400 mm",
+    "Maschinenabmessungen (LxBxH) :": "983 × 658 × 1059 mm",
+    "Abmessungen der Verpackung :": "660 × 570 × 610 mm"
+  },
+  "source_url": "https://www.hahn-profis.de/hahn-sohn-cedrus-rb01c---kompakter-asthacksler-mit-loncin-motor-und-trommelschneidewerk/",
+  "image_urls": [
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/12320_cedrb01c-01.jpg?ff=1&x=1024&y=768&q=85&ts=68a470f5&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/hacksler/",
+  "category_label": "holzhaecksler",
+  "images": [
+    "products/hahn-profis-de/benzin-h-cksler-hahn-sohn-cedrus-rb01c/1.jpg"
+  ]
+}

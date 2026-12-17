@@ -88,6 +88,18 @@
    "category": "https://www.hahn-profis.de/holzspalter/",
    "folder": "products/hahn-profis-de/k-nner-s-hnen-elektro-holzspalter-ks-12the-v-65-40"
   },
+  "https://www.hahn-profis.de/230-v-2/": {
+   "category": "https://www.hahn-profis.de/diesel-generatoren-2/",
+   "folder": "products/hahn-profis-de/230-v"
+  },
+  "https://www.hahn-profis.de/outlet---konner-sohnen-dieselgenerator-ks-9200hdes-1-3-atsr-silent/": {
+   "category": "https://www.hahn-profis.de/diesel-generatoren-2/",
+   "folder": "products/hahn-profis-de/outlet-k-nner-s-hnen-dieselgenerator-ks-9200hdes-1-3-atsr-si"
+  },
+  "https://www.hahn-profis.de/dieselgenerator-rde12500sta3-11-25-kva/": {
+   "category": "https://www.hahn-profis.de/diesel-generatoren-2/",
+   "folder": "products/hahn-profis-de/dieselgenerator-rde12500sta3-11-25-kva"
+  },
   "https://www.dpx.nl/de/voorraad/honda-fh8220twe-7-2-kva-generator-dpx-17964/": {
    "category": "https://www.dpx.nl/de/voorraad/",
    "folder": "products/dpx-nl/honda-fh8220twe-7-2-kva-generator-dpx-17964"
@@ -95,6 +107,10 @@
   "https://www.dpx.nl/de/voorraad/honda-fh9220twe-8-7-kva-generator-dpx-17965/": {
    "category": "https://www.dpx.nl/de/voorraad/",
    "folder": "products/dpx-nl/honda-fh9220twe-8-7-kva-generator-dpx-17965"
+  },
+  "https://www.dpx.nl/de/voorraad/rehlko-k9-9-kva-generator-dpx-17000/": {
+   "category": "https://www.dpx.nl/de/voorraad/",
+   "folder": "products/dpx-nl/rehlko-k9-9-kva-generator-dpx-17000"
   },
   "https://www.dpx.nl/de/voorraad/kubota-d722-mps113tde-10-kva-genset-dpx-25122/": {
    "category": "https://www.dpx.nl/de/voorraad/",
@@ -112,24 +128,287 @@
    "category": "https://www.dpx.nl/de/voorraad/",
    "folder": "products/dpx-nl/dpx-cj164c-13-5-kva-lichtmaschine-dpx-33900"
   },
+  "https://www.dpx.nl/de/voorraad/cat-de13-5e3-13-5-kva-generator-dpx-18001-2/": {
+   "category": "https://www.dpx.nl/de/voorraad/",
+   "folder": "products/dpx-nl/cat-de13-5e3-13-5-kva-generator-dpx-18001"
+  },
   "https://www.dpx.nl/de/voorraad/dpx-sf-164c-13-kva-alternator-dpx-33801/": {
    "category": "https://www.dpx.nl/de/voorraad/",
    "folder": "products/dpx-nl/dpx-sf-164c-13-kva-generator-dpx-33801"
   },
-  "https://www.dpx.nl/de/voorraad/fg-wilson-p13-5-6-13-5-kva-genset-dpx-16000/": {
-   "category": "https://www.dpx.nl/de/voorraad/",
-   "folder": "products/dpx-nl/fg-wilson-p13-5-6-13-5-kva-stromaggregat-dpx-16000"
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler/lumag-rambohc20hz-detail": {
+   "category": "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler",
+   "folder": "products/profi-bau-shop-de/lumag-zapfwellen-scheibenradh-cksler-rambo-hc20hz"
   },
-  "https://www.dpx.nl/de/voorraad/genset-mpm-15-400-i-k-welding-genset-dpx-35500-2/": {
-   "category": "https://www.dpx.nl/de/voorraad/",
-   "folder": "products/dpx-nl/stromaggregat-mpm-15-400-i-k-schwei-stromaggregat-dpx-35500"
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler/wematik-wlm16-detail": {
+   "category": "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler",
+   "folder": "products/profi-bau-shop-de/wematik-lund-100-holzh-cksler-zapfwellenantrieb-f-r-traktore"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler/wematik-wlm44-detail": {
+   "category": "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler",
+   "folder": "products/profi-bau-shop-de/wematik-lund-100-hydro-holzh-cksler-mit-hydraulischem-einzug"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler/lumag-rambohc15hv2-detail": {
+   "category": "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler",
+   "folder": "products/profi-bau-shop-de/lumag-benzin-scheibenradh-cksler-rambo-hc15h-v2"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler/lumag-rambohm200-detail": {
+   "category": "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler",
+   "folder": "products/profi-bau-shop-de/lumag-holzhacker-rambo-hm200"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler/wematik-wlm17-detail": {
+   "category": "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler",
+   "folder": "products/profi-bau-shop-de/wematik-lund-200-holzh-cksler-zapfwellenantrieb"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler/wematik-wlm46-detail": {
+   "category": "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler",
+   "folder": "products/profi-bau-shop-de/wematik-lund-200-hydro-holzh-cksler"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler/wematik-wlm23-detail": {
+   "category": "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler",
+   "folder": "products/profi-bau-shop-de/wematik-lund-150-hydro-holzh-cksler-mit-hydraulischem-einzug"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler/lumag-gamulhc100-detail": {
+   "category": "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler",
+   "folder": "products/profi-bau-shop-de/lumag-benzin-trommelh-cksler-gamul-hc100"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler/lumag-rambohc10e-detail": {
+   "category": "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler",
+   "folder": "products/profi-bau-shop-de/lumag-elektro-trommelh-cksler-rambo-hc10e"
+  },
+  "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64381": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64375&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/atlas-copco-qes-9-400v-7-kw-diesel-stromerzeuger"
+  },
+  "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64400": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64375&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/atlas-copco-qes-14-400v-11-kw-diesel-stromerzeuger"
+  },
+  "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64401": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64375&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/atlas-copco-qes-20-400v-16-kw-diesel-stromerzeuger"
+  },
+  "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64355": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64375&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/atlas-copco-qes-30-kd-400v-sv1-26-kw-diesel-stromerzeuger"
+  },
+  "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64371": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64375&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/atlas-copco-qes-30-kd-400v-svf-26-kw-diesel-stromerzeuger"
+  },
+  "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64356": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64375&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/atlas-copco-qes-40-kd-400v-sv1-34-kw-diesel-stromerzeuger"
+  },
+  "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64372": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64375&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/atlas-copco-qes-40-kd-400v-svf-34-kw-diesel-stromerzeuger"
+  },
+  "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64357": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64375&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/atlas-copco-qes-60-cud-400v-sv1-48-kw-diesel-stromerzeuger"
+  },
+  "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64373": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64375&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/atlas-copco-qes-60-cud-400v-svf-48-kw-diesel-stromerzeuger"
+  },
+  "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64358": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64375&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/atlas-copco-qes-80-cud-400v-sv1-72-kw-diesel-stromerzeuger"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/elektroartikel-strom-und-licht/stromerzeuger/endress-ese-25-bw-diesel-stromerzeuger-stationary-power-line-detail": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=60550&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/endress-ese-25-bw-diesel-stromerzeuger-stationary-power-line"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/elektroartikel-strom-und-licht/stromerzeuger/endress-ese-45-bw-stationaerer-diesel-stromerzeuger-fuer-professionelle-anwendungen-detail": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=60550&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/endress-ese-45-bw-station-rer-diesel-stromerzeuger-f-r-profe"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/elektroartikel-strom-und-licht/stromerzeuger/endress-ese-65-pw-as-mit-haube-53-kw-diesel-stromerzeuger-detail": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=60550&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/endress-ese-65-pw-as-diesel-stromerzeuger-53-kw-mit-schallsc"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/elektroartikel-strom-und-licht/stromerzeuger/endress-ese-110-iw-as-mit-haube-88-kw-diesel-stromerzeuger-detail": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=60550&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/endress-ese-110-iw-as-diesel-stromerzeuger-88-kw-mit-haube"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/elektroartikel-strom-und-licht/stromerzeuger/endress-ese-135-iw-as-mit-haube-109-kw-diesel-stromerzeuger-detail": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=60550&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/endress-ese-135-iw-as-diesel-stromerzeuger-109-kw-mit-haube"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/elektroartikel-strom-und-licht/stromerzeuger/endress-ese-175-iw-as-mit-haube-141-kw-diesel-stromerzeuger-detail": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=60550&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/endress-ese-175-iw-as-diesel-stromerzeuger-mit-schallschutzh"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/elektroartikel-strom-und-licht/stromerzeuger/endress-ese-190-iw-as-mit-haube-152-kw-diesel-stromerzeuger-detail": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=60550&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/endress-ese-190-iw-as-diesel-stromerzeuger-mit-haube-152-kw"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/elektroartikel-strom-und-licht/stromerzeuger/endress-ese-220-iw-as-mit-haube-176-kw-diesel-stromerzeuger-detail": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=60550&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/endress-ese-220-iw-as-station-rer-diesel-stromerzeuger-176-k"
+  },
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/elektroartikel-strom-und-licht/stromerzeuger/endress-ese-90-iw-as-mit-haube-72-kw-diesel-stromerzeuger-detail": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=60550&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/endress-ese-90-iw-as-diesel-stromerzeuger-72-kw-mit-haube"
+  },
+  "https://www.profi-bau-shop.de/aktionen/atlas-copco-qes-80-cud-400v-sv1-72-kw-diesel-stromerzeuger-detail": {
+   "category": "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=60550&virtuemart_category_id=2346",
+   "folder": "products/profi-bau-shop-de/atlas-copco-qes-80-cud-400v-sv1-72-kw-diesel-stromerzeuger-atlas-copco-81621044"
+  },
+  "https://www.hahn-profis.de/hahn-sohn-ats-6-kw-10-a---innenbereich/": {
+   "category": "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-9300ss3/",
+   "folder": "products/hahn-profis-de/hahn-sohn-ats-6-kw-10-a-innenbereich-netzumschalter-f-r-hde-"
+  },
+  "https://www.hahn-profis.de/avr-spannungsregler-fur-den-dieselgenerator-hahn-sohn-hde-9300ss3/": {
+   "category": "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-9300ss3/",
+   "folder": "products/hahn-profis-de/avr-spannungsregler-f-r-den-dieselgenerator-hahn-sohn-hde-93"
+  },
+  "https://www.hahn-profis.de/kraftstoff-einspritzpumpe-fur-den-dieselgenerator-hahn-sohn-hde-9300ss3/": {
+   "category": "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-9300ss3/",
+   "folder": "products/hahn-profis-de/kraftstoff-einspritzpumpe-f-r-den-dieselgenerator-hahn-sohn-"
+  },
+  "https://www.hahn-profis.de/anlasser-12-v-1-2-kw-fur-den-dieselgenerator-hahn-sohn-hde-9300ss3/": {
+   "category": "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-9300ss3/",
+   "folder": "products/hahn-profis-de/anlasser-12-v-1-2-kw-f-r-den-dieselgenerator-hahn-sohn-hde-9"
+  },
+  "https://www.hahn-profis.de/konner-sohnen-olfilter-fur-dieselgeneratoren-ks-9300-9200-9100/": {
+   "category": "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-9300ss3/",
+   "folder": "products/hahn-profis-de/k-nner-s-hnen-lfilter-f-r-dieselgeneratoren-ks-9300-9200-910"
+  },
+  "https://www.hahn-profis.de/astschredder/": {
+   "category": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+   "folder": "products/hahn-profis-de/astschredder"
+  },
+  "https://www.hahn-profis.de/verbreiterungsklinke-hahn-sohn-cedrus-fur-holzspalter-ls06v/": {
+   "category": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+   "folder": "products/hahn-profis-de/verbreiterungsklinke-hahn-sohn-cedrus-f-r-holzspalter-ls06v"
+  },
+  "https://www.hahn-profis.de/kreuzspaltkeil-hahn-sohn-cedrus-fur-spaltkeil-ls07v--vierteilig/": {
+   "category": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+   "folder": "products/hahn-profis-de/kreuzspaltkeil-hahn-sohn-cedrus-f-r-spaltkeil-ls07v-vierteil"
+  },
+  "https://www.hahn-profis.de/loncin-langer-olfilter-lc2v80-t231--originalteil/": {
+   "category": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+   "folder": "products/hahn-profis-de/loncin-langer-lfilter-lc2v80-t231-originalteil"
+  },
+  "https://www.hahn-profis.de/ovaler-luftfilter-loncin-lc2v80-t231--originalteil/": {
+   "category": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+   "folder": "products/hahn-profis-de/ovaler-luftfilter-loncin-lc2v80-t231-originalteil"
+  },
+  "https://www.hahn-profis.de/kreuz-spaltkeil-hahn-sohn-cedrus-fur-spaltkeile-ls08v-ls09v--vierteilig-/": {
+   "category": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+   "folder": "products/hahn-profis-de/kreuz-spaltkeil-hahn-sohn-cedrus-f-r-spaltkeile-ls08v-ls09v-"
+  },
+  "https://www.hahn-profis.de/benzin-hacksler-hahn-sohn-cedrus-rb02/": {
+   "category": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+   "folder": "products/hahn-profis-de/benzin-h-cksler-hahn-sohn-cedrus-rb02"
+  },
+  "https://www.hahn-profis.de/benzin-hacksler-hahn-sohn-cedrus-rb03/": {
+   "category": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+   "folder": "products/hahn-profis-de/benzin-h-cksler-hahn-sohn-cedrus-rb03"
+  },
+  "https://www.hahn-profis.de/elektro-hacksler-hahn-sohn-cedrus-re04/": {
+   "category": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+   "folder": "products/hahn-profis-de/elektrischer-astschredder-hahn-sohn-cedrus-re04"
+  },
+  "https://www.hahn-profis.de/konner-sohnen-holzschredder-ks-700ws/": {
+   "category": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+   "folder": "products/hahn-profis-de/k-nner-s-hnen-holzschredder-ks-700ws"
+  },
+  "https://www.hahn-profis.de/hahn-sohn-cedrus-rb01c---kompakter-asthacksler-mit-loncin-motor-und-trommelschneidewerk/": {
+   "category": "https://www.hahn-profis.de/hacksler/",
+   "folder": "products/hahn-profis-de/benzin-h-cksler-hahn-sohn-cedrus-rb01c"
+  },
+  "https://www.hahn-profis.de/hahn-sohn-cedrus-rb02pro-astbrecher/": {
+   "category": "https://www.hahn-profis.de/hacksler/",
+   "folder": "products/hahn-profis-de/benzin-h-cksler-hahn-sohn-cedrus-rb02pro"
+  },
+  "https://www.hahn-profis.de/hahn-sohn-cedrus-rb05pro-he-astbrecher/": {
+   "category": "https://www.hahn-profis.de/hacksler/",
+   "folder": "products/hahn-profis-de/benzin-h-cksler-hahn-sohn-cedrus-rb05pro-he"
+  },
+  "https://www.hahn-profis.de/ersatzklinge-3-schrauben-fur-den-zerkleinerer-cedrus-rb02pro/": {
+   "category": "https://www.hahn-profis.de/hahn-sohn-cedrus-rb02pro-astbrecher/",
+   "folder": "products/hahn-profis-de/ersatzklinge-3-schrauben-f-r-den-zerkleinerer-cedrus-rb02pro"
+  },
+  "https://www.hahn-profis.de/luftfilter-fur-den-hacksler-cedrus-rb02pro/": {
+   "category": "https://www.hahn-profis.de/hahn-sohn-cedrus-rb02pro-astbrecher/",
+   "folder": "products/hahn-profis-de/luftfilter-f-r-den-h-cksler-cedrus-rb02pro"
   }
  },
  "categories_done": [
   "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/holzspalter",
   "https://www.hahn-profis.de/holzspalter/",
   "https://www.baywa.de/c/forst/holz-haeckseln/c-ch_w_bwp_level_6171421",
-  "https://www.dpx.nl/de/voorraad/"
+  "https://www.hahn-profis.de/diesel-generatoren-2/",
+  "https://www.dpx.nl/de/voorraad/",
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/holzbearbeitung/haecksler",
+  "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=64375&virtuemart_category_id=2346",
+  "https://www.profi-bau-shop.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=60550&virtuemart_category_id=2346",
+  "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-9300ss3/",
+  "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+  "https://www.hahn-profis.de/hacksler/",
+  "https://www.hahn-profis.de/hahn-sohn-cedrus-rb02pro-astbrecher/"
  ],
- "rejected": []
+ "rejected": [
+  "https://www.hahn-profis.de/230-v-400-v-2/",
+  "https://www.hahn-profis.de/benzin-hackmaschine-hahn-sohn-cedrus-rb04pro-e/",
+  "https://www.hahn-profis.de/benzinbetriebener-gartenholzhacksler-hahn-sohn-hdv02apro/",
+  "https://www.hahn-profis.de/benzinbetriebener-gartenholzhacksler-hahn-sohn-hdv03apro-e-mit-elektrostart/",
+  "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-cedrus-dg7e-3f/",
+  "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-15000ea3/",
+  "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-15000sa3/",
+  "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-18000sa3/",
+  "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-9300ss3/",
+  "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-9300ss3:anfrage/",
+  "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-9300ss3:lieferangebot/",
+  "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-9300ss3:preis-beobachten/",
+  "https://www.hahn-profis.de/geschaftsbewertung/",
+  "https://www.hahn-profis.de/hacksler/",
+  "https://www.hahn-profis.de/hahn-sohn-cedrus-professional-r13p---professioneller-benzin-holzhacksler-mit-hydraulischem-einzugssystem/",
+  "https://www.hahn-profis.de/hahn-sohn-cedrus-r13---professioneller-anhanger-asthacksler-mit-loncin-benzinmotor-18-kw/",
+  "https://www.hahn-profis.de/hahn-sohn-cedrus-rb02pro-astbrecher:anfrage/",
+  "https://www.hahn-profis.de/hahn-sohn-cedrus-rb02pro-astbrecher:lieferangebot/",
+  "https://www.hahn-profis.de/hahn-sohn-cedrus-rb02pro-astbrecher:preis-beobachten/",
+  "https://www.hahn-profis.de/hahn-sohn-cedrus-rb05pro-he-v-benzin-holzhacksler-mit-hydraulischem-einzug--120-mm/",
+  "https://www.hahn-profis.de/hahn-sohn-cedrus-rb06pro-e-v-benzin-holzhacksler--150-mm/",
+  "https://www.hahn-profis.de/hahn-sohn-cedrus-rbd16---professioneller-trommelhacker-mit-hydraulischem-zufuhrer-und-anhanger-der-kategorie-b/",
+  "https://www.hahn-profis.de/hahn-sohn-diesel-generator-hde-9000-sa-1-3-7-kw/",
+  "https://www.hahn-profis.de/hahn-sohn-generator-hde-9000-ea-ea3-1-3-6-5-kw/",
+  "https://www.hahn-profis.de/hahn-sohn-hdv01a-benzin-asthacksler/",
+  "https://www.hahn-profis.de/hahn-sohn-hdv05apro-e-benzin-holzhacksler/",
+  "https://www.hahn-profis.de/hahn-sohn-multitech-4t-10w-30-2x1l/",
+  "https://www.hahn-profis.de/hahn-sohn-multitech-4t-10w-30/",
+  "https://www.hahn-profis.de/holzspalter/",
+  "https://www.hahn-profis.de/konner-sohnen-diesel-generator-ks-6100hde--euro-v-/",
+  "https://www.hahn-profis.de/konner-sohnen-diesel-generator-ks-8100hde--euro-v--230-v/",
+  "https://www.hahn-profis.de/konner-sohnen-diesel-generator-ks-8100hde-1-3-atsr/",
+  "https://www.hahn-profis.de/konner-sohnen-diesel-generator-ks-9100hde-1-3-atsr--euro-v-/",
+  "https://www.hahn-profis.de/konner-sohnen-diesel-generator-ks-9200hdes-1-3-hd-atsr-230-380v/",
+  "https://www.hahn-profis.de/konner-sohnen-diesel-generator-ks-9300-de-1-3-atsr-230v-380v/",
+  "https://www.hahn-profis.de/konner-sohnen-diesel-inverter-generator-ks-9500ide-atsr/",
+  "https://www.hahn-profis.de/kraftstofffilter-fur-hahn-sohn-diesel-generator-hde-9000--hde-9300ss3--hgg14000e3a-und-hgg-22000e3a/",
+  "https://www.hahn-profis.de/kundencenter/vergessene-kennwort/",
+  "https://www.hahn-profis.de/luftfilter-fur-hahn-sohn-diesel-generatoren-hde-9000-hde-9300ss3-und-konner-sohnen-diesel-generatoren-9300-9200/",
+  "https://www.hahn-profis.de/marke/hahn-sohn-cedrus/",
+  "https://www.hahn-profis.de/marke/hahn-sohn/",
+  "https://www.hahn-profis.de/messerschraube-cedrus-m10-25-mm-hacksler-rb02-rb03-rb04/",
+  "https://www.hahn-profis.de/outlet---konner-sohnen-dieselgenerator-ks-9300de-atsr-super-s--euro-v/",
+  "https://www.hahn-profis.de/professioneller-benzin-hacksler-hahn-sohn-hdv04apro-e-mit-elektrostart/",
+  "https://www.hahn-profis.de/registration/",
+  "https://www.profi-bau-shop.de/images/stories/virtuemart/product/Atlas_Copco_8162104444.jpg",
+  "https://www.profi-bau-shop.de/images/stories/virtuemart/product/Atlas_Copco_8162104444_2.jpg",
+  "https://www.profi-bau-shop.de/images/stories/virtuemart/product/Atlas_Copco_8162104444_3.jpg",
+  "https://www.profi-bau-shop.de/images/stories/virtuemart/product/Atlas_Copco_8162104444_4.jpg",
+  "https://www.profi-bau-shop.de/images/stories/virtuemart/product/Atlas_Copco_8162104444_5.jpg",
+  "https://www.profi-bau-shop.de/images/stories/virtuemart/product/atlascopco/Atlas_Copco_QES_Stromerzeuger_5.jpg",
+  "https://www.profi-bau-shop.de/images/stories/virtuemart/product/atlascopco/Atlas_Copco_QES_Stromerzeuger_6.jpg",
+  "https://www.profi-bau-shop.de/images/stories/virtuemart/product/endress/ENDRESS_321244_main.jpg",
+  "https://www.profi-bau-shop.de/profi-bau-shop/manufacturer/atlas-copco",
+  "https://www.profi-bau-shop.de/profi-bau-shop/manufacturer/endress-stromerzeuger",
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/elektroartikel-strom-und-licht/stromerzeuger",
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/elektroartikel-strom-und-licht/stromerzeuger/atlas-copco-qes-100-cud-400v-svf-80-kw-diesel-stromerzeuger-detail?task=askquestion&tmpl=component",
+  "https://www.profi-bau-shop.de/profi-bau-shop/shop/elektroartikel-strom-und-licht/stromerzeuger/endress-ese-90-iw-as-mit-haube-72-kw-diesel-stromerzeuger-detail?task=askquestion&tmpl=component"
+ ]
 }

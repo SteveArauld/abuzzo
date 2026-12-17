@@ -1,0 +1,31 @@
+{
+  "name": "AVR-Spannungsregler für den Dieselgenerator Hahn & Sohn HDE 9300SS3",
+  "sku": "AVR_9300",
+  "brand": null,
+  "description": "AVR-Spannungsregler für den Dieselgenerator Hahn & Sohn HDE 9300SS3. \n\nOriginaler automatischer Spannungsregler (AVR) für den Diesel-Stromerzeuger Hahn & Sohn HDE 9300SS3. Er hält eine stabile Ausgangsspannung von 230/400 V unabhängig von Schwankungen der Last und der Motordrehzahl aufrecht. Die vergossene Ausführung…",
+  "description_html": "",
+  "price": 53.3,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {
+    "Kategorie :": "Ersatzteile",
+    "Gewicht :": "0.18 kg",
+    "Bauteiltyp :": "Automatischer Spannungsregler (AVR)",
+    "Geeignet für :": "Hahn & Sohn HDE 9300SS3",
+    "Motor der Zentrale :": "192F, Einzylinder-Viertakt-Dieselmotor, 499 cm³",
+    "Leistung des Generators :": "230/400 V, 50 Hz, 6–6,5 kW",
+    "Ausführung :": "mit Harz vergossene Platine in einem Kunststoffgehäuse",
+    "Form des Gehäuses :": "sektorförmig (fächerförmig)",
+    "Anschluss :": "6 Leiter, 2 Steckverbinder",
+    "Montage :": "2 Öffnungen mit Metalldurchführungen"
+  },
+  "source_url": "https://www.hahn-profis.de/avr-spannungsregler-fur-den-dieselgenerator-hahn-sohn-hde-9300ss3/",
+  "image_urls": [
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/17427_250f2332-7001-41c7-b2fe-2007d92af64d.png?ff=1&x=1024&y=768&q=85&ts=6aa0f052&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-9300ss3/",
+  "category_label": "diesel_stromerzeuger",
+  "images": [
+    "products/hahn-profis-de/avr-spannungsregler-f-r-den-dieselgenerator-hahn-sohn-hde-93/1.png"
+  ]
+}

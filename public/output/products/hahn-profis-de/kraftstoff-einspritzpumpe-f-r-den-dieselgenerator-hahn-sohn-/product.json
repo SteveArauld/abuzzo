@@ -1,0 +1,28 @@
+{
+  "name": "Kraftstoff-Einspritzpumpe für den Dieselgenerator Hahn & Sohn HDE 9300SS3",
+  "sku": "FUEL_PUMP_9300",
+  "brand": null,
+  "description": "Kraftstoff-Einspritzpumpe für den Dieselgenerator Hahn & Sohn HDE 9300SS3. \nOriginale Einspritzpumpe für den Diesel-Stromerzeuger Hahn & Sohn HDE 9300SS3 mit einzylindrigem Motor 192F mit 499 cm³ Hubraum. Sie dosiert den Dieselkraftstoff unter hohem Druck zur Einspritzdüse und regelt die Kraftstoffmenge entsprechend…",
+  "description_html": "",
+  "price": 40.9,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {
+    "Kategorie :": "Ersatzteile",
+    "Gewicht :": "0.5 kg",
+    "Teileart :": "Kraftstoff-Einspritzpumpe",
+    "Geeignet für :": "Hahn & Sohn HDE 9300SS3",
+    "Motor :": "192F, Einzylinder-Viertakt-Dieselmotor, 499 cm³, luftgekühlt",
+    "Gehäusematerial :": "Gusseisen",
+    "Ausführung :": "Komplettbaugruppe mit Kolben, Feder und Auslassventil"
+  },
+  "source_url": "https://www.hahn-profis.de/kraftstoff-einspritzpumpe-fur-den-dieselgenerator-hahn-sohn-hde-9300ss3/",
+  "image_urls": [
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/17430_fuel-pump-1.png?ff=1&x=1024&y=768&q=85&ts=6aa0f941&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-9300ss3/",
+  "category_label": "diesel_stromerzeuger",
+  "images": [
+    "products/hahn-profis-de/kraftstoff-einspritzpumpe-f-r-den-dieselgenerator-hahn-sohn-/1.png"
+  ]
+}

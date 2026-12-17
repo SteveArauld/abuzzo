@@ -1,0 +1,24 @@
+{
+  "name": "Astschredder",
+  "sku": null,
+  "brand": null,
+  "description": "Astschredder, Hahn Profis",
+  "description_html": "",
+  "price": 102.5,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {},
+  "source_url": "https://www.hahn-profis.de/astschredder/",
+  "image_urls": [
+    "https://www.hahn-profis.de/user/categories/orig/11441-8.jpg",
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/12236_cedre03-01.jpg?ff=1&x=1024&y=768&q=85&ts=6814a905&sg=161563f2",
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/11441-8_cedre01-01.jpg?ff=1&x=1024&y=768&q=85&ts=67e52971&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+  "category_label": "holzspalter",
+  "images": [
+    "products/hahn-profis-de/astschredder/1.jpg",
+    "products/hahn-profis-de/astschredder/2.jpg",
+    "products/hahn-profis-de/astschredder/3.jpg"
+  ]
+}

@@ -55,6 +55,37 @@ class StorefrontTest extends TestCase
             ->assertNotFound();
     }
 
+    public function test_imported_products_appear_in_the_category_from_the_catalog_label(): void
+    {
+        $splitter = Product::query()->where('sku', '12895')->firstOrFail();
+        $chipper = Product::query()->where('sku', '13502')->firstOrFail();
+        $generator = Product::query()->where('sku', 'DPX-33900')->firstOrFail();
+        $processor = Product::query()->where('sku', 'LUMAG SSA50020PROEZ')->firstOrFail();
+
+        $this->assertSame('holzspalter', $splitter->category->slug);
+        $this->assertSame('holzhacksler', $chipper->category->slug);
+        $this->assertSame('diesel-stromerzeuger', $generator->category->slug);
+        $this->assertSame('saegespaltautomaten', $processor->category->slug);
+
+        $this->get(route('categories.show', 'holzhacksler'))
+            ->assertOk()
+            ->assertSee($chipper->name)
+            ->assertDontSee('In dieser Kategorie sind derzeit keine Maschinen veröffentlicht.');
+
+        $this->get(route('categories.show', 'diesel-stromerzeuger'))
+            ->assertOk()
+            ->assertSee($generator->name)
+            ->assertDontSee('In dieser Kategorie sind derzeit keine Maschinen veröffentlicht.');
+
+        $this->get(route('categories.show', 'holzspalter'))
+            ->assertOk()
+            ->assertSee($splitter->name);
+
+        $this->get(route('categories.show', 'saegespaltautomaten'))
+            ->assertOk()
+            ->assertSee($processor->name);
+    }
+
     public function test_shop_search_limits_the_catalog_to_matching_machines(): void
     {
         $this->get(route('shop', ['q' => 'DPX-33900']))

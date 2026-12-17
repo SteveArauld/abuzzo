@@ -1,0 +1,31 @@
+{
+  "name": "Elektrischer Astschredder Hahn & Sohn Cedrus RE04",
+  "sku": "16387",
+  "brand": null,
+  "description": "Elektrischer Astschredder Hahn & Sohn Cedrus RE04. Max. Astdurchmesser: 45 mmGewicht: 10 kg\r\nMotorleistung:  2800 W",
+  "description_html": "",
+  "price": 113.0,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {
+    "Kategorie :": "Astschredder",
+    "Garantie :": "2 Jahre",
+    "Gewicht :": "8.7 kg",
+    "EAN :": "5906434229022",
+    "Motorleistung :": "2800 W",
+    "Spannung / Frequenz :": "230 V / 50 Hz",
+    "Maximaler Durchmesser der Äste :": "45 mm",
+    "Anzahl der Klingen :": "2 aus rostfreiem Stahl",
+    "Volumen des Sammelbehälters :": "45 l",
+    "Sicherheitsfunktionen :": "Überlastungsschutz, Reversierbetrieb"
+  },
+  "source_url": "https://www.hahn-profis.de/elektro-hacksler-hahn-sohn-cedrus-re04/",
+  "image_urls": [
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/11444-1_cedre04-01.jpg?ff=1&x=1024&y=768&q=85&ts=67e52971&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+  "category_label": "holzspalter",
+  "images": [
+    "products/hahn-profis-de/elektrischer-astschredder-hahn-sohn-cedrus-re04/1.jpg"
+  ]
+}

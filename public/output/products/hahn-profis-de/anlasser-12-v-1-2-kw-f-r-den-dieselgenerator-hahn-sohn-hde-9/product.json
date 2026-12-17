@@ -1,0 +1,30 @@
+{
+  "name": "Anlasser 12 V / 1,2 kW für den Dieselgenerator Hahn & Sohn HDE 9300SS3",
+  "sku": "START_MOTOR_9300",
+  "brand": null,
+  "description": "Anlasser 12 V / 1,2 kW für den Dieselgenerator Hahn & Sohn HDE 9300SS3. \nOriginaler Elektrostarter HW12-1 für den Diesel-Stromerzeuger Hahn & Sohn HDE 9300SS3. Ausführung 12 V, Leistung 1,2 kW, Ritzel mit 8 Zähnen. Aluminium-Frontgehäuse mit Montageflansch und integrierter elektromagnetischer Schalter - komplettes…",
+  "description_html": "",
+  "price": 123.6,
+  "currency": "EUR",
+  "availability": null,
+  "specs": {
+    "Kategorie :": "Ersatzteile",
+    "Gewicht :": "3 kg",
+    "Teileart :": "Elektrostarter",
+    "Spannung :": "12 V",
+    "Leistung :": "1,2 kW",
+    "Anzahl der Zähne des Ritzels :": "8",
+    "Geeignet für :": "Hahn & Sohn HDE 9300SS3",
+    "Motor :": "192F, Einzylinder-Viertakt-Dieselmotor, 499 cm³, luftgekühlt",
+    "Elektromagnetischer Schalter :": "Bestandteil des Anlassers"
+  },
+  "source_url": "https://www.hahn-profis.de/anlasser-12-v-1-2-kw-fur-den-dieselgenerator-hahn-sohn-hde-9300ss3/",
+  "image_urls": [
+    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/17433_start-motor-9300.png?ff=1&x=1024&y=768&q=85&ts=6aa1041d&sg=161563f2"
+  ],
+  "category_url": "https://www.hahn-profis.de/dieselgenerator-hahn-sohn-hde-9300ss3/",
+  "category_label": "diesel_stromerzeuger",
+  "images": [
+    "products/hahn-profis-de/anlasser-12-v-1-2-kw-f-r-den-dieselgenerator-hahn-sohn-hde-9/1.png"
+  ]
+}
