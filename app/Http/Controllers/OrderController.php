@@ -6,6 +6,7 @@ use App\Http\Requests\StoreOrderRequest;
 use App\Mail\OrderConfirmation;
 use App\Models\Order;
 use App\Support\Cart;
+use App\Support\ShopInfo;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Mail;
@@ -70,10 +71,8 @@ class OrderController extends Controller
         });
 
         $customerMailed = $this->send($order, $order->email, false);
-        $admin = config('shop.company.email');
-        $adminMailed = is_string($admin) && $admin !== ''
-            ? $this->send($order, $admin, true)
-            : false;
+        $admin = ShopInfo::orderRecipient();
+        $adminMailed = $admin !== null && $this->send($order, $admin, true);
 
         $cart->clear();
 

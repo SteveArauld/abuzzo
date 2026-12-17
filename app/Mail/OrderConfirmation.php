@@ -5,6 +5,7 @@ namespace App\Mail;
 use App\Models\Order;
 use Illuminate\Bus\Queueable;
 use Illuminate\Mail\Mailable;
+use Illuminate\Mail\Mailables\Address;
 use Illuminate\Mail\Mailables\Content;
 use Illuminate\Mail\Mailables\Envelope;
 use Illuminate\Queue\SerializesModels;
@@ -21,7 +22,12 @@ class OrderConfirmation extends Mailable
             ? 'Neue Bestellung '.$this->order->number
             : 'Bestellbestätigung '.$this->order->number;
 
-        return new Envelope(subject: $subject);
+        return new Envelope(
+            subject: $subject,
+            replyTo: $this->forAdmin
+                ? [new Address($this->order->email, $this->order->name)]
+                : [],
+        );
     }
 
     public function content(): Content

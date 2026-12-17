@@ -3,8 +3,10 @@
 namespace App\Http\Controllers;
 
 use App\Http\Requests\StoreInquiryRequest;
+use App\Mail\InquiryReceived;
 use App\Models\Inquiry;
 use App\Models\Product;
+use App\Support\ShopInfo;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -48,14 +50,12 @@ class InquiryController extends Controller
             'locale' => app()->getLocale(),
         ]);
 
-        $recipient = config('shop.company.email');
+        $recipient = ShopInfo::orderRecipient();
         $mailed = false;
 
-        if (is_string($recipient) && $recipient !== '') {
+        if (is_string($recipient)) {
             try {
-                Mail::raw($this->mailBody($inquiry), function ($message) use ($recipient, $inquiry): void {
-                    $message->to($recipient)->replyTo($inquiry->email)->subject('Anfrage '.$inquiry->id);
-                });
+                Mail::to($recipient)->send(new InquiryReceived($inquiry->load('product')));
                 $mailed = true;
             } catch (Throwable $exception) {
                 report($exception);
@@ -63,20 +63,5 @@ class InquiryController extends Controller
         }
 
         return back()->with('status', __($mailed ? 'ui.form.sent_mail' : 'ui.form.sent'));
-    }
-
-    private function mailBody(Inquiry $inquiry): string
-    {
-        return implode("\n", [
-            'Typ: '.$inquiry->type,
-            'Name: '.$inquiry->name,
-            'E-Mail: '.$inquiry->email,
-            'Telefon: '.($inquiry->phone ?? '—'),
-            'Firma: '.($inquiry->company ?? '—'),
-            'Menge: '.($inquiry->quantity ?? '—'),
-            'Produkt: '.($inquiry->product_id ?? '—'),
-            '',
-            $inquiry->message,
-        ]);
     }
 }

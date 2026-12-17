@@ -58,6 +58,11 @@ class OrderTest extends TestCase
             return $mail->hasTo('shop@example.com') && $mail->forAdmin === true;
         });
 
+        $html = (new OrderConfirmation($order->load('items'), true))->render();
+        $this->assertStringContainsString('#1D503D', $html);
+        $this->assertStringContainsString('logo-abruzzo-light.png', $html);
+        $this->assertStringContainsString($order->number, $html);
+
         $this->get(route('checkout'))
             ->assertOk()
             ->assertSee($order->number, false)
@@ -102,6 +107,24 @@ class OrderTest extends TestCase
             ->assertSessionHasErrors('cart');
 
         $this->assertDatabaseCount(Order::class, 0);
+    }
+
+    public function test_the_shop_copy_uses_the_sender_address_when_no_shop_email_is_set(): void
+    {
+        Mail::fake();
+        config([
+            'shop.company.email' => null,
+            'mail.from.address' => 'admin@example.com',
+        ]);
+
+        $product = Product::factory()->create();
+        $this->postJson(route('cart.store'), ['product_id' => $product->id])->assertOk();
+
+        $this->post(route('orders.store'), $this->orderPayload())->assertRedirect();
+
+        Mail::assertSent(OrderConfirmation::class, function (OrderConfirmation $mail): bool {
+            return $mail->hasTo('admin@example.com') && $mail->forAdmin === true;
+        });
     }
 
     /**

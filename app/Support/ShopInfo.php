@@ -12,6 +12,17 @@ final class ShopInfo
         return config('shop.company');
     }
 
+    public static function orderRecipient(): ?string
+    {
+        foreach ([config('shop.company.email'), config('mail.from.address')] as $address) {
+            if (is_string($address) && trim($address) !== '') {
+                return trim($address);
+            }
+        }
+
+        return null;
+    }
+
     /**
      * @return list<string>
      */
