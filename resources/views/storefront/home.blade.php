@@ -11,7 +11,7 @@
     <div class="flat-spacing-2 pb-0">
         <div class="container">
             <div class="grid-cls-layout grid-cls-v4">
-                <div class="item1 collection-v09 style-v9 hover-img">
+                <div class="item1 collection-v09 style-v9 has-overlay hover-img">
                     <div class="cls-image img-style">
                         <div class="wow fadeZoomOut h-100">
                             <img loading="eager" width="792" height="613" src="{{ asset('images/hero-showroom.jpg') }}?v=6" alt="Maschinen von Abruzzo Macchine SRL">
@@ -21,7 +21,7 @@
                         <a href="{{ route('shop') }}" class="tf-btn btn-green gr-2 size2 px-large">Maschinen entdecken</a>
                     </div>
                 </div>
-                <div class="item2 collection-v09 style-v9 hover-img">
+                <div class="item2 collection-v09 style-v9 has-overlay hover-img">
                     <div class="cls-image img-style">
                         <div class="wow fadeZoomOut h-100">
                             <img loading="lazy" width="563" height="300" src="{{ asset($splitter?->coverPath() ?? 'images/catalog/holzspalter.jpg') }}" alt="Holzspalter">
@@ -29,14 +29,14 @@
                     </div>
                     <div class="cls-content pst-left y-center wow fadeInUpBlur">
                         <div class="content_head">
-                            <p class="mini-title text-caption fw-medium text-bg-26">HOLZSPALTER</p>
+                            <p class="mini-title text-caption fw-medium">HOLZSPALTER</p>
                             <h3 class="title">Professionelle Spalter</h3>
                             <p class="desc">Vertikal, horizontal und hydraulisch.</p>
                         </div>
                         <a href="{{ $splitter ? route('categories.show', $splitter) : route('shop') }}" class="tf-btn btn-green gr-2 size2 px-large">Kategorie öffnen</a>
                     </div>
                 </div>
-                <div class="item3 collection-v09 style-v9 hover-img">
+                <div class="item3 collection-v09 style-v9 has-overlay hover-img">
                     <div class="cls-image img-style">
                         <div class="wow fadeZoomOut h-100">
                             <img loading="lazy" width="563" height="300" src="{{ asset($generator?->coverPath() ?? 'images/catalog/diesel-stromerzeuger.jpg') }}" alt="Stromerzeuger">
@@ -44,7 +44,7 @@
                     </div>
                     <div class="cls-content pst-left y-center wow fadeInUpBlur">
                         <div class="content_head">
-                            <p class="mini-title text-caption fw-medium text-bg-26">STROMERZEUGER</p>
+                            <p class="mini-title text-caption fw-medium">STROMERZEUGER</p>
                             <h3 class="title">Diesel Stromerzeuger</h3>
                             <p class="desc">Aggregate für Betrieb und Notstrom.</p>
                         </div>

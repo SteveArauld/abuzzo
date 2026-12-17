@@ -1,45 +1,45 @@
 {
-  "name": "Könner & Söhnen Holzschredder KS 700WS",
-  "sku": "7422",
-  "brand": null,
-  "description": "Könner & Söhnen Holzschredder KS 700WS. Motorleistung: 15 PSAnzahl der Schneidmesser: 2Gewicht: 230 kg\r\n ",
-  "description_html": "",
-  "price": 1928.0,
-  "currency": "EUR",
-  "availability": null,
-  "specs": {
-    "Kategorie :": "Häcksler",
-    "Garantie :": "2 Jahre",
-    "Gewicht :": "50 kg",
-    "EAN :": "4260405361687",
-    "Motorleistung :": "15 PS",
-    "Anlasser :": "Hand/Elektro",
-    "Anzahl der Schneidmesser :": "2",
-    "Max. Durchmesser einzelner Äste (empfohlen) :": "30 mm",
-    "Max. Gesamtdurchmesser des Hackguts (Bündel) :": "120 mm",
-    "Auswurfhöhe :": "1600 mm",
-    "Größe der Ausgangsspäne :": "10-20 mm",
-    "Die maximale Drehzahl der Hackscheiben beträgt, U/min. :": "3000",
-    "Typ des Motors :": "Benzin Viertakt",
-    "Hubraum :": "420 cm3",
-    "Modell des Motors :": "KS 430",
-    "Motordrehzahl, U/min :": "3600",
-    "Volumen des Kraftstoffbehälters :": "6,5 l",
-    "Motoröl-Füllmenge :": "1,1 l",
-    "Räder :": "16″",
-    "Abmessungen Netto (LxBxH) :": "2550x1100x1600 mm",
-    "Abmessungen Brutto (LxBxH) :": "1140x660x1120 mm",
-    "Nettogewicht :": "210 kg",
-    "Bruttogewicht :": "230 kg",
-    "Schutzklasse :": "IP54M"
-  },
-  "source_url": "https://www.hahn-profis.de/konner-sohnen-holzschredder-ks-700ws/",
-  "image_urls": [
-    "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/7422-2_ks-700ws-01.png?ff=1&x=1024&y=768&q=85&ts=6315b805&sg=161563f2"
-  ],
-  "category_url": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
-  "category_label": "holzspalter",
-  "images": [
-    "products/hahn-profis-de/k-nner-s-hnen-holzschredder-ks-700ws/1.png"
-  ]
+    "name": "Könner & Söhnen Holzschredder KS 700WS",
+    "sku": "7422",
+    "brand": null,
+    "description": "Könner & Söhnen Holzschredder KS 700WS. Motorleistung: 15 PSAnzahl der Schneidmesser: 2Gewicht: 230 kg\r\n ",
+    "description_html": "",
+    "price": 1928,
+    "currency": "EUR",
+    "availability": null,
+    "specs": {
+        "Kategorie :": "Häcksler",
+        "Garantie :": "2 Jahre",
+        "Gewicht :": "50 kg",
+        "EAN :": "4260405361687",
+        "Motorleistung :": "15 PS",
+        "Anlasser :": "Hand/Elektro",
+        "Anzahl der Schneidmesser :": "2",
+        "Max. Durchmesser einzelner Äste (empfohlen) :": "30 mm",
+        "Max. Gesamtdurchmesser des Hackguts (Bündel) :": "120 mm",
+        "Auswurfhöhe :": "1600 mm",
+        "Größe der Ausgangsspäne :": "10-20 mm",
+        "Die maximale Drehzahl der Hackscheiben beträgt, U/min. :": "3000",
+        "Typ des Motors :": "Benzin Viertakt",
+        "Hubraum :": "420 cm3",
+        "Modell des Motors :": "KS 430",
+        "Motordrehzahl, U/min :": "3600",
+        "Volumen des Kraftstoffbehälters :": "6,5 l",
+        "Motoröl-Füllmenge :": "1,1 l",
+        "Räder :": "16″",
+        "Abmessungen Netto (LxBxH) :": "2550x1100x1600 mm",
+        "Abmessungen Brutto (LxBxH) :": "1140x660x1120 mm",
+        "Nettogewicht :": "210 kg",
+        "Bruttogewicht :": "230 kg",
+        "Schutzklasse :": "IP54M"
+    },
+    "source_url": "https://www.hahn-profis.de/konner-sohnen-holzschredder-ks-700ws/",
+    "image_urls": [
+        "https://cdn.myshoptet.com/usr/www.hahn-profis.de/user/shop/big/7422-2_ks-700ws-01.png?ff=1&x=1024&y=768&q=85&ts=6315b805&sg=161563f2"
+    ],
+    "category_url": "https://www.hahn-profis.de/holzspalter-und-holzschredder/",
+    "category_label": "holzhaecksler",
+    "images": [
+        "products/hahn-profis-de/k-nner-s-hnen-holzschredder-ks-700ws/1.png"
+    ]
 }

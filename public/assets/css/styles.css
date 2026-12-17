@@ -21975,4 +21975,32 @@ html:not([dir=rtl]) .noUi-horizontal .noUi-origin {
   align-items: center;
 }
 
+.box-nav-menu > .menu-item {
+  position: relative;
+}
+.box-nav-menu > .menu-item > .sub-menu {
+  left: 0;
+  top: 100%;
+  z-index: 40;
+}
+
+.grid-cls-v4 .collection-v09.has-overlay::before {
+  background:
+    linear-gradient(90deg, rgba(12, 18, 14, 0.58) 0%, rgba(12, 18, 14, 0.28) 48%, rgba(12, 18, 14, 0.08) 100%),
+    linear-gradient(180deg, rgba(12, 18, 14, 0.18) 0%, rgba(12, 18, 14, 0.08) 100%);
+}
+.grid-cls-v4 .collection-v09.has-overlay .cls-content .mini-title {
+  color: #c9e6d2;
+}
+.grid-cls-v4 .collection-v09.has-overlay .cls-content .title,
+.grid-cls-v4 .collection-v09.has-overlay .cls-content .desc {
+  color: #fff;
+}
+.grid-cls-v4 .collection-v09.has-overlay .cls-content .desc {
+  opacity: 0.92;
+}
+.grid-cls-v4 .item1.collection-v09.has-overlay::before {
+  background: linear-gradient(180deg, rgba(12, 18, 14, 0.08) 35%, rgba(12, 18, 14, 0.42) 100%);
+}
+
 /*# sourceMappingURL=styles.css.map */

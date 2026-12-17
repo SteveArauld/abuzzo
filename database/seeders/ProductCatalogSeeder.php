@@ -33,6 +33,7 @@ class ProductCatalogSeeder extends Seeder
         Product::query()->delete();
 
         $categories = Category::query()->get()->keyBy('slug');
+        $seenSkus = [];
 
         foreach ($items as $item) {
             if (! is_array($item) || ! is_string($item['name'] ?? null)) {
@@ -46,6 +47,12 @@ class ProductCatalogSeeder extends Seeder
             }
 
             $sku = $this->limited($item['sku'] ?? null) ?: Str::slug($item['name']);
+
+            if (isset($seenSkus[$sku])) {
+                continue;
+            }
+
+            $seenSkus[$sku] = true;
             $specs = $this->specs($item['specs'] ?? []);
             $price = is_numeric($item['price'] ?? null) ? (float) $item['price'] : null;
             $gross = $price !== null ? Money::eurosToCents($price) : null;
